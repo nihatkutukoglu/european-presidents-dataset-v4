@@ -1,0 +1,10 @@
+﻿metric,filled_or_count,denominator,percent
+v2_rows_labeled_direct,128,128,100.00
+actual_direct_or_direct_like_poll_rows_after_model_check,122,128,95.31
+winner_votes_coverage_actual_polls,121,122,99.18
+winner_vote_share_coverage_actual_polls,122,122,100.00
+runner_up_name_coverage_actual_polls,122,122,100.00
+runner_up_votes_coverage_actual_polls,121,122,99.18
+runner_up_vote_share_coverage_actual_polls,122,122,100.00
+turnout_coverage_actual_polls,122,122,100.00
+source_url_coverage_all_128,128,128,100.00

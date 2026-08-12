@@ -1,0 +1,22 @@
+term_id,leader_id,leader_name,country,issue_type,source_url
+term_ireland_catherine_connolly_2025_11_11,leader_catherine_connolly,Catherine Connolly,Ireland,CONFLICTING,https://www.wikidata.org/wiki/Q5052598
+term_portugal_antonio_ramalho_eanes_1976_07_14,leader_antonio_ramalho_eanes,António Ramalho Eanes,Portugal,CONFLICTING,https://www.wikidata.org/wiki/Q60114
+term_soviet_union_mikhail_kalinin_1926_01_01,leader_mikhail_kalinin,Mikhail Kalinin,Soviet Union,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q229828
+term_soviet_union_nikolai_shvernik_1946_03_19,leader_nikolai_shvernik,Nikolai Shvernik,Soviet Union,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q355639
+term_soviet_union_leonid_brezhnev_1960_05_07,leader_leonid_brezhnev,Leonid Brezhnev,Soviet Union,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q765165
+term_soviet_union_leonid_brezhnev_1977_06_16,leader_leonid_brezhnev,Leonid Brezhnev,Soviet Union,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q765165
+term_soviet_union_konstantin_chernenko_1984_04_11,leader_konstantin_chernenko,Konstantin Chernenko,Soviet Union,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q127442
+term_czechoslovakia_klement_gottwald_1948_06_14,leader_klement_gottwald,Klement Gottwald,Czechoslovakia,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q296054
+term_czechoslovakia_ludvik_svoboda_1968_03_30,leader_ludvik_svoboda,Ludvík Svoboda,Czechoslovakia,historical nationality equals dataset country (review only),https://www.wikidata.org/wiki/Q310000
+term_czech_republic_vaclav_klaus_2003_03_07,leader_vaclav_klaus,Václav Klaus,Czech Republic,CONFLICTING,https://www.wikidata.org/wiki/Q57434
+term_yugoslavia_sfr_collective_rotating_presidency_1980_05_15,leader_collective_rotating_presidency,collective rotating presidency,Yugoslavia (SFR),REVIEW_RECOMMENDED; leader without biography source,
+term_azerbaijan_ilham_aliyev_2003_10_31,leader_ilham_aliyev,Ilham Aliyev,Azerbaijan,CONFLICTING,https://www.wikidata.org/wiki/Q57371
+term_germany_nazi_germany_adolf_hitler_1934_08_02,leader_adolf_hitler,Adolf Hitler,Germany (Nazi Germany),missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q352
+term_italy_giovanni_gronchi_1955_05_11,leader_giovanni_gronchi,Giovanni Gronchi,Italy,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q1241
+term_greece_michail_stasinopoulos_1974_12_19,leader_michail_stasinopoulos,Michail Stasinopoulos,Greece,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q373532
+term_turkey_mustafa_kemal_ataturk_1923_10_29,leader_mustafa_kemal_ataturk,Mustafa Kemal Atatürk,Turkey,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q5152
+term_lithuania_dalia_grybauskaite_2009_07_12,leader_dalia_grybauskaite,Dalia Grybauskaitė,Lithuania,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q57379
+term_belarus_stanislav_shushkevich_1991_09_19,leader_stanislav_shushkevich,Stanislav Shushkevich,Belarus,"missing biography field(s): birth_date, place_of_birth, nationality",https://www.wikidata.org/wiki/Q113846587
+term_georgia_mikheil_saakashvili_2004_01_25,leader_mikheil_saakashvili,Mikheil Saakashvili,Georgia,missing biography field(s): nationality,https://www.wikidata.org/wiki/Q43330
+term_armenia_levon_ter_petrosyan_1991_11_11,leader_levon_ter_petrosyan,Levon Ter-Petrosyan,Armenia,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q612949
+term_azerbaijan_abulfaz_elchibey_1992_06_16,leader_abulfaz_elchibey,Abulfaz Elchibey,Azerbaijan,missing biography field(s): birth_date,https://www.wikidata.org/wiki/Q319912

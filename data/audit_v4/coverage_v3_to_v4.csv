@@ -1,0 +1,14 @@
+﻿field,v3_filled,v3_total,v3_pct,v4_filled,v4_total,v4_pct,change_pp
+birth_year,90,328,27.4,327,328,99.7,72.3
+gender,97,328,29.6,328,328,100.0,70.4
+education_level,97,328,29.6,328,328,100.0,70.4
+main_university,0,328,0.0,202,328,61.6,61.6
+main_field_of_study,97,328,29.6,312,328,95.1,65.5
+degree,27,328,8.2,222,328,67.7,59.5
+primary_occupation,97,328,29.6,328,328,100.0,70.4
+party_name,328,328,100.0,328,328,100.0,0.0
+party_family_broad,248,328,75.6,248,328,75.6,0.0
+left_right_score_0_10,80,328,24.4,99,328,30.2,5.8
+ideology_label_v4,,,,328,328,100.0,
+leader_enrichment_source_v4,,,,328,328,100.0,
+leader_enrichment_source_url_v4,,,,111,328,33.8,

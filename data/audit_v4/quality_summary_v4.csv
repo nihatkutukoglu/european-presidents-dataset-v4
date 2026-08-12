@@ -1,0 +1,11 @@
+﻿metric,value,definition
+term_rows,328,One row per presidential term/event record in V4 final table
+unique_leaders,314,Unique leader_id count
+duplicate_term_ids,0,Duplicate term_id count
+duplicate_leader_ids_in_leader_table,0,Duplicate leader_id count
+structural_quality_score,100.0,ID/row-structure checks; not a content score
+core_content_coverage_score,100.0,"Average coverage of birth year, gender, education classification, occupation, party, interpretable ideology label"
+strict_content_completeness_score,81.1,"Average including exact university, field, degree, party-family and numeric ideology fields"
+source_quality_score,56.4,"Average URL/source coverage across leader, election and ideology provenance columns"
+overall_quality_score,80.6,30% structural + 45% strict content + 25% source quality
+manual_review_leaders,6,Conflicting/review-recommended or still core-gap leaders

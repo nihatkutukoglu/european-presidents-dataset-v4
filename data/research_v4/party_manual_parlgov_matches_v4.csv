@@ -1,0 +1,14 @@
+﻿country,dataset_party_name,parlgov_party_id,parlgov_party_name,parlgov_family,parlgov_left_right,match_method,source_url
+France,Independent Republicans,59,Independent Republicans | Liberal Democracy,Conservative,7.0577,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Italy,Christian Democracy,1633,Christian Democrats,Christian democracy,5.6611,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Finland,Social Democratic Party,395,Social Democratic Party of Finland,Social democracy,3.5595,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Croatia,Social Democratic Party,1493,Social Democratic Party of Croatia,Social democracy,3.2456,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Malta,Labour Party,1003,Malta Labour Party,Social democracy,4.2105,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+France,Union for a Popular Movement,658,Union for a Popular Movement | The Republicans,Conservative,7.4997,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Turkey,True Path Party,1141,Right Path Party,Conservative,6.8239,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Lithuania,Democratic Labour Party,519,Democratic Labour Party of Lithuania,Social democracy,3.3333,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Hungary,Fidesz,921,Fidesz -- Hungarian Civic Union,Conservative,6.5432,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Finland,Agrarian League,94,Centre Party,Agrarian,5.8027,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Finland,Centre Party,94,Centre Party,Agrarian,5.8027,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Latvia,Union of Greens and Farmers,466,Green and Farmers' Union,Agrarian,5.2632,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx
+Romania,Democratic Party,419,Democratic Party,Liberal,5.3875,manual_lineage_or_name_match_reviewed,https://www.parlgov.org/data/parlgov.xlsx

@@ -1,0 +1,9 @@
+﻿source_name,source_url,source_type,role
+PLAD – Political Leaders Affiliation Database,https://plad.uni-goettingen.de/data/,academic_data_portal,Methodology and leader-data source registry; PLAD documents manually compiled leader tenure/education/background data.
+Cursus Honorum (Baturo 2016),https://plad.uni-goettingen.de/uploads/CursusHonorum2016.xlsx,academic_dataset,Direct source for accepted academic leader matches and prior-career/education coding.
+Profession and Education of Political Leaders,https://axel-dreher.de/wp-content/uploads/Professiondata.xls,academic_dataset,Reference dataset listed by PLAD for profession/education of political leaders.
+ParlGov,https://www.parlgov.org/,academic_dataset,Party family and static left-right party-position crosswalk.
+CHES-Europe,https://www.chesdata.eu/ches-europe,academic_expert_survey,Time-varying European party ideology scores used where matched in V2/V3.
+Presidency of Moldova – Maia Sandu biography,https://presedinte.md/eng/biography,official_biography,Direct V4 example/source for education and prior occupation.
+Office of the President of Estonia – Alar Karis biography,https://president.ee/en/president/biography/,official_biography,Direct V4 example/source for education and academic career.
+Atifete Jahjaga biography,https://en.wikipedia.org/wiki/Atifete_Jahjaga,secondary_reference,"Secondary page with cited education/police-career details; marked as secondary, not official."

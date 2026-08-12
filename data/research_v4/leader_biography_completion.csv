@@ -1,0 +1,315 @@
+leader_id,leader_name,birth_date,place_of_birth,nationality,citizenship_raw,source_name,source_url,retrieved_at,verification_status
+leader_gaston_doumergue,Gaston Doumergue,1863-08-01,Aigues-Vives,France,France,Wikidata,https://www.wikidata.org/wiki/Q296064,2026-08-11T07:38:12Z,VERIFIED
+leader_paul_doumer,Paul Doumer,1857-03-22,Aurillac,France,France,Wikidata,https://www.wikidata.org/wiki/Q12680,2026-08-11T07:38:12Z,VERIFIED
+leader_albert_lebrun,Albert Lebrun,1871-08-29,Mercy-le-Haut,France,France,Wikidata,https://www.wikidata.org/wiki/Q158749,2026-08-11T07:38:12Z,VERIFIED
+leader_vincent_auriol,Vincent Auriol,1884-08-27,Revel,France,France,Wikidata,https://www.wikidata.org/wiki/Q158772,2026-08-11T07:38:12Z,VERIFIED
+leader_rene_coty,René Coty,1882-03-20,Le Havre,France,France,Wikidata,https://www.wikidata.org/wiki/Q158768,2026-08-11T07:38:12Z,VERIFIED
+leader_charles_de_gaulle,Charles de Gaulle,1890-11-22,Lille,France,France,Wikidata,https://www.wikidata.org/wiki/Q2042,2026-08-11T07:38:12Z,VERIFIED
+leader_alain_poher,Alain Poher,1909-04-17,Ablon-sur-Seine,France,France,Wikidata,https://www.wikidata.org/wiki/Q12950,2026-08-11T07:38:12Z,VERIFIED
+leader_georges_pompidou,Georges Pompidou,1911-07-05,Montboudif,France,France,Wikidata,https://www.wikidata.org/wiki/Q2185,2026-08-11T07:38:12Z,VERIFIED
+leader_valery_giscard_d_estaing,Valéry Giscard d'Estaing,1926-02-02,Koblenz,France,France,Wikidata,https://www.wikidata.org/wiki/Q2124,2026-08-11T07:38:12Z,VERIFIED
+leader_francois_mitterrand,François Mitterrand,1916-10-26,Maison natale de François Mitterrand,France,France,Wikidata,https://www.wikidata.org/wiki/Q2038,2026-08-11T07:38:12Z,VERIFIED
+leader_jacques_chirac,Jacques Chirac,1932-11-29,Q117662853,France,France,Wikidata,https://www.wikidata.org/wiki/Q2105,2026-08-11T07:38:12Z,VERIFIED
+leader_nicolas_sarkozy,Nicolas Sarkozy,1955-01-28,Paris,France,France,Wikidata,https://www.wikidata.org/wiki/Q329,2026-08-11T07:38:12Z,VERIFIED
+leader_francois_hollande,François Hollande,1954-08-12,Rouen,France,France,Wikidata,https://www.wikidata.org/wiki/Q157,2026-08-11T07:38:12Z,VERIFIED
+leader_emmanuel_macron,Emmanuel Macron,1977-12-21,Amiens,France,France,Wikidata,https://www.wikidata.org/wiki/Q3052772,2026-08-11T07:38:12Z,VERIFIED
+leader_paul_von_hindenburg,Paul von Hindenburg,1847-10-02,6 Podgórna Street in Poznań,Germany; Kingdom of Prussia,Germany; Kingdom of Prussia,Wikidata,https://www.wikidata.org/wiki/Q2667,2026-08-11T07:38:12Z,VERIFIED
+leader_adolf_hitler,Adolf Hitler,,Braunau am Inn,Austria; Nazi Germany; Cisleithania; German Reich,Austria; Nazi Germany; Cisleithania; German Reich,Wikidata,https://www.wikidata.org/wiki/Q352,2026-08-11T07:38:12Z,VERIFIED
+leader_karl_donitz,Karl Dönitz,1891-09-16,Grünau,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q76437,2026-08-11T07:38:12Z,VERIFIED
+leader_theodor_heuss,Theodor Heuss,1884-01-31,Brackenheim,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2594,2026-08-11T07:38:12Z,VERIFIED
+leader_heinrich_lubke,Heinrich Lübke,1894-10-14,Sundern (Sauerland),Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2582,2026-08-11T07:38:12Z,VERIFIED
+leader_gustav_heinemann,Gustav Heinemann,1899-07-23,Schwelm,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2573,2026-08-11T07:38:12Z,VERIFIED
+leader_walter_scheel,Walter Scheel,1919-07-08,Solingen,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2571,2026-08-11T07:38:12Z,VERIFIED
+leader_karl_carstens,Karl Carstens,1914-12-14,Bremen,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2569,2026-08-11T07:38:12Z,VERIFIED
+leader_richard_von_weizsacker,Richard von Weizsäcker,1920-04-15,New Palace,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2567,2026-08-11T07:38:12Z,VERIFIED
+leader_roman_herzog,Roman Herzog,1934-04-05,Landshut,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2563,2026-08-11T07:38:12Z,VERIFIED
+leader_johannes_rau,Johannes Rau,1931-01-16,Wuppertal,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2551,2026-08-11T07:38:12Z,VERIFIED
+leader_horst_kohler,Horst Köhler,1943-02-22,Skierbieszów,Poland; Germany,Poland; Germany,Wikidata,https://www.wikidata.org/wiki/Q2542,2026-08-11T07:38:12Z,VERIFIED
+leader_christian_wulff,Christian Wulff,1959-06-19,Osnabrück,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2540,2026-08-11T07:38:12Z,VERIFIED
+leader_joachim_gauck,Joachim Gauck,1940-01-24,Rostock,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q2538,2026-08-11T07:38:12Z,VERIFIED
+leader_frank_walter_steinmeier,Frank-Walter Steinmeier,1956-01-05,Detmold,Germany,Germany,Wikidata,https://www.wikidata.org/wiki/Q76658,2026-08-11T07:38:12Z,VERIFIED
+leader_wilhelm_pieck,Wilhelm Pieck,1876-01-03,Guben,German Democratic Republic,German Democratic Republic,Wikidata,https://www.wikidata.org/wiki/Q65917,2026-08-11T07:38:12Z,VERIFIED
+leader_walter_ulbricht,Walter Ulbricht,1893-06-30,Leipzig,German Democratic Republic,German Democratic Republic,Wikidata,https://www.wikidata.org/wiki/Q2628,2026-08-11T07:38:12Z,VERIFIED
+leader_willi_stoph,Willi Stoph,1914-07-09,Schöneberg,German Democratic Republic,German Democratic Republic,Wikidata,https://www.wikidata.org/wiki/Q2610,2026-08-11T07:38:12Z,VERIFIED
+leader_erich_honecker,Erich Honecker,1912-08-25,Neunkirchen,Germany; German Democratic Republic; Territory of the Saar Basin,Germany; German Democratic Republic; Territory of the Saar Basin,Wikidata,https://www.wikidata.org/wiki/Q2607,2026-08-11T07:38:12Z,VERIFIED
+leader_egon_krenz,Egon Krenz,1937-03-19,Kołobrzeg,Germany; German Democratic Republic,Germany; German Democratic Republic,Wikidata,https://www.wikidata.org/wiki/Q2602,2026-08-11T07:38:12Z,VERIFIED
+leader_manfred_gerlach,Manfred Gerlach,1928-05-08,Leipzig,Germany; German Democratic Republic,Germany; German Democratic Republic,Wikidata,https://www.wikidata.org/wiki/Q2601,2026-08-11T07:38:12Z,VERIFIED
+leader_enrico_de_nicola,Enrico De Nicola,1877-11-09,Naples,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1245,2026-08-11T07:38:12Z,VERIFIED
+leader_luigi_einaudi,Luigi Einaudi,1874-03-24,Carrù,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1242,2026-08-11T07:38:12Z,VERIFIED
+leader_giovanni_gronchi,Giovanni Gronchi,,Pontedera,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1241,2026-08-11T07:38:12Z,VERIFIED
+leader_antonio_segni,Antonio Segni,1891-02-02,Sassari,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1240,2026-08-11T07:38:12Z,VERIFIED
+leader_giuseppe_saragat,Giuseppe Saragat,1898-09-19,Turin,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1238,2026-08-11T07:38:12Z,VERIFIED
+leader_giovanni_leone,Giovanni Leone,1908-11-03,Naples,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1235,2026-08-11T07:38:12Z,VERIFIED
+leader_sandro_pertini,Sandro Pertini,1896-09-25,San Giovanni,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1233,2026-08-11T07:38:12Z,VERIFIED
+leader_francesco_cossiga,Francesco Cossiga,1928-07-26,Sassari,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1230,2026-08-11T07:38:12Z,VERIFIED
+leader_oscar_luigi_scalfaro,Oscar Luigi Scalfaro,1918-09-09,Novara,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1228,2026-08-11T07:38:12Z,VERIFIED
+leader_carlo_azeglio_ciampi,Carlo Azeglio Ciampi,1920-12-09,Livorno,Italy; Kingdom of Italy,Italy; Kingdom of Italy,Wikidata,https://www.wikidata.org/wiki/Q1224,2026-08-11T07:38:12Z,VERIFIED
+leader_giorgio_napolitano,Giorgio Napolitano,1925-06-29,Naples,Italy,Italy,Wikidata,https://www.wikidata.org/wiki/Q1220,2026-08-11T07:38:12Z,VERIFIED
+leader_sergio_mattarella,Sergio Mattarella,1941-07-23,Palermo,Italy,Italy,Wikidata,https://www.wikidata.org/wiki/Q3956186,2026-08-11T07:38:12Z,VERIFIED
+leader_michael_hainisch,Michael Hainisch,1858-08-15,Gloggnitz,Austria,Austria,Wikidata,https://www.wikidata.org/wiki/Q84475,2026-08-11T07:38:12Z,VERIFIED
+leader_wilhelm_miklas,Wilhelm Miklas,1872-10-15,Krems,Austria; Cisleithania,Austria; Cisleithania,Wikidata,https://www.wikidata.org/wiki/Q84263,2026-08-11T07:38:12Z,VERIFIED
+leader_karl_renner,Karl Renner,1870-12-14,Dolní Dunajovice,Austria; Cisleithania,Austria; Cisleithania,Wikidata,https://www.wikidata.org/wiki/Q11726,2026-08-11T07:38:12Z,VERIFIED
+leader_theodor_korner,Theodor Körner,1873-04-24,Komárom,Austria,Austria,Wikidata,https://www.wikidata.org/wiki/Q84204,2026-08-11T07:38:12Z,VERIFIED
+leader_adolf_scharf,Adolf Schärf,1890-04-20,Mikulov,Austria,Austria,Wikidata,https://www.wikidata.org/wiki/Q72898,2026-08-11T07:38:12Z,VERIFIED
+leader_franz_jonas,Franz Jonas,1899-10-04,Floridsdorf,Austria; Nazi Germany; Cisleithania,Austria; Nazi Germany; Cisleithania,Wikidata,https://www.wikidata.org/wiki/Q13014,2026-08-11T07:38:12Z,VERIFIED
+leader_rudolf_kirchschlager,Rudolf Kirchschläger,1915-03-20,Niederkappel,Austria; Nazi Germany; Cisleithania,Austria; Nazi Germany; Cisleithania,Wikidata,https://www.wikidata.org/wiki/Q72856,2026-08-11T07:38:12Z,VERIFIED
+leader_kurt_waldheim,Kurt Waldheim,1918-12-21,Sankt Andrä-Wördern,Austria; Nazi Germany,Austria; Nazi Germany,Wikidata,https://www.wikidata.org/wiki/Q1260,2026-08-11T07:38:12Z,VERIFIED
+leader_thomas_klestil,Thomas Klestil,1932-11-04,Vienna,Austria,Austria,Wikidata,https://www.wikidata.org/wiki/Q78490,2026-08-11T07:38:12Z,VERIFIED
+leader_heinz_fischer,Heinz Fischer,1938-10-09,Graz,Austria,Austria,Wikidata,https://www.wikidata.org/wiki/Q11753,2026-08-11T07:38:12Z,VERIFIED
+leader_alexander_van_der_bellen,Alexander Van der Bellen,1944-01-18,Vienna,Austria; Estonia,Austria; Estonia,Wikidata,https://www.wikidata.org/wiki/Q78869,2026-08-11T07:38:12Z,VERIFIED
+leader_lauri_relander,Lauri Relander,1883-05-31,Kurkijoki,Finland; Russian Empire; Grand Duchy of Finland,Finland; Russian Empire; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q214009,2026-08-11T07:38:12Z,VERIFIED
+leader_pehr_evind_svinhufvud,Pehr Evind Svinhufvud,1861-12-15,Sääksmäki; Rapola,Finland; Grand Duchy of Finland,Finland; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q209439,2026-08-11T07:38:12Z,VERIFIED
+leader_kyosti_kallio,Kyösti Kallio,1873-04-10,Nivala,Finland; Grand Duchy of Finland,Finland; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q209441,2026-08-11T07:38:12Z,VERIFIED
+leader_risto_ryti,Risto Ryti,1889-02-03,Huittinen,Finland; Grand Duchy of Finland,Finland; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q209435,2026-08-11T07:38:12Z,VERIFIED
+leader_carl_gustaf_emil_mannerheim,Carl Gustaf Emil Mannerheim,1867-06-16,Louhisaari Manor,Finland; Russian Empire; Grand Duchy of Finland,Finland; Russian Empire; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q152306,2026-08-11T07:38:12Z,VERIFIED
+leader_juho_kusti_paasikivi,Juho Kusti Paasikivi,1870-11-27,Hämeenkoski,Finland; Grand Duchy of Finland,Finland; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q202171,2026-08-11T07:38:12Z,VERIFIED
+leader_urho_kekkonen,Urho Kekkonen,1900-09-03,Lepikon torppa,Finland; Grand Duchy of Finland,Finland; Grand Duchy of Finland,Wikidata,https://www.wikidata.org/wiki/Q179858,2026-08-11T07:38:12Z,VERIFIED
+leader_mauno_koivisto,Mauno Koivisto,1923-11-25,Turku,Finland,Finland,Wikidata,https://www.wikidata.org/wiki/Q29021,2026-08-11T07:38:12Z,VERIFIED
+leader_martti_ahtisaari,Martti Ahtisaari,1937-06-23,Vyborg,Finland,Finland,Wikidata,https://www.wikidata.org/wiki/Q29230,2026-08-11T07:38:12Z,VERIFIED
+leader_tarja_halonen,Tarja Halonen,1943-12-24,Helsinki,Finland,Finland,Wikidata,https://www.wikidata.org/wiki/Q29213,2026-08-11T07:38:12Z,VERIFIED
+leader_sauli_niinisto,Sauli Niinistö,1948-08-24,Salo,Finland,Finland,Wikidata,https://www.wikidata.org/wiki/Q29207,2026-08-11T07:38:12Z,VERIFIED
+leader_alexander_stubb,Alexander Stubb,1968-04-01,Helsinki,Finland,Finland,Wikidata,https://www.wikidata.org/wiki/Q503143,2026-08-11T07:38:12Z,VERIFIED
+leader_douglas_hyde,Douglas Hyde,1860-01-17,Castlerea,Ireland; Irish Free State; United Kingdom of Great Britain and Ireland,Ireland; Irish Free State; United Kingdom of Great Britain and Ireland,Wikidata,https://www.wikidata.org/wiki/Q237951,2026-08-11T07:38:12Z,VERIFIED
+leader_sean_t_o_kelly,Seán T. O'Kelly,1882-08-25,Dublin,Ireland; Irish Free State; United Kingdom of Great Britain and Ireland; Irish Republic,Ireland; Irish Free State; United Kingdom of Great Britain and Ireland; Irish Republic,Wikidata,https://www.wikidata.org/wiki/Q327203,2026-08-11T07:38:12Z,VERIFIED
+leader_eamon_de_valera,Éamon de Valera,1882-10-14,Manhattan,Ireland; United States; Irish Free State,Ireland; United States; Irish Free State,Wikidata,https://www.wikidata.org/wiki/Q173347,2026-08-11T07:38:12Z,VERIFIED
+leader_erskine_hamilton_childers,Erskine Hamilton Childers,1905-12-11,London,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q356450,2026-08-11T07:38:12Z,VERIFIED
+leader_cearbhall_o_dalaigh,Cearbhall Ó Dálaigh,1911-02-12,Bray,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q380894,2026-08-11T07:38:12Z,VERIFIED
+leader_patrick_hillery,Patrick Hillery,1923-05-02,Milltown Malbay,Ireland; Irish Free State,Ireland; Irish Free State,Wikidata,https://www.wikidata.org/wiki/Q310994,2026-08-11T07:38:12Z,VERIFIED
+leader_mary_robinson,Mary Robinson,1944-05-21,Ballina,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q188214,2026-08-11T07:38:12Z,VERIFIED
+leader_mary_mcaleese,Mary McAleese,1951-06-27,Belfast,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q174662,2026-08-11T07:38:12Z,VERIFIED
+leader_michael_d_higgins,Michael D. Higgins,1941-04-18,Limerick,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q57276,2026-08-11T07:38:12Z,VERIFIED
+leader_catherine_connolly,Catherine Connolly,,Galway,Ireland,Ireland,Wikidata,https://www.wikidata.org/wiki/Q5052598,2026-08-11T07:38:12Z,CONFLICTING
+leader_bernardino_machado,Bernardino Machado,1851-03-28,Rio de Janeiro,Portugal; Kingdom of Portugal,Portugal; Kingdom of Portugal,Wikidata,https://www.wikidata.org/wiki/Q455317,2026-08-11T07:38:12Z,VERIFIED
+leader_oscar_carmona,Óscar Carmona,1869-11-24,Lisbon,Portugal; Kingdom of Portugal,Portugal; Kingdom of Portugal,Wikidata,https://www.wikidata.org/wiki/Q314022,2026-08-11T07:38:12Z,VERIFIED
+leader_francisco_craveiro_lopes,Francisco Craveiro Lopes,1894-04-12,Lisbon,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q359362,2026-08-11T07:38:12Z,VERIFIED
+leader_americo_tomas,Américo Tomás,1894-11-19,Lisbon,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q371840,2026-08-11T07:38:12Z,VERIFIED
+leader_antonio_de_spinola,António de Spínola,1910-04-11,Estremoz,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q336884,2026-08-11T07:38:12Z,VERIFIED
+leader_francisco_da_costa_gomes,Francisco da Costa Gomes,1914-06-30,Chaves,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q348880,2026-08-11T07:38:12Z,VERIFIED
+leader_antonio_ramalho_eanes,António Ramalho Eanes,,Alcains,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q60114,2026-08-11T07:38:12Z,CONFLICTING
+leader_mario_soares,Mário Soares,1924-12-07,Lisbon,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q156781,2026-08-11T07:38:12Z,VERIFIED
+leader_jorge_sampaio,Jorge Sampaio,1939-09-18,Lisbon,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q156780,2026-08-11T07:38:12Z,VERIFIED
+leader_anibal_cavaco_silva,Aníbal Cavaco Silva,1939-07-15,Boliqueime,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q57398,2026-08-11T07:38:12Z,VERIFIED
+leader_marcelo_rebelo_de_sousa,Marcelo Rebelo de Sousa,1948-12-12,Lisbon,Portugal,Portugal,Wikidata,https://www.wikidata.org/wiki/Q6756617,2026-08-11T07:38:12Z,VERIFIED
+leader_pavlos_kountouriotis,Pavlos Kountouriotis,1855-04-21,Hydra,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q374655,2026-08-11T07:38:12Z,VERIFIED
+leader_theodoros_pangalos,Theodoros Pangalos,1878-01-11,Salamis Island,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q515693,2026-08-11T07:38:12Z,VERIFIED
+leader_alexandros_zaimis,Alexandros Zaimis,1855-11-21,Athens; Patras,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q332096,2026-08-11T07:38:12Z,VERIFIED
+leader_georgios_papadopoulos,Georgios Papadopoulos,1919-05-05,Elaiochori,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q156505,2026-08-11T07:38:12Z,VERIFIED
+leader_phaedon_gizikis,Phaedon Gizikis,1917-06-16,Pagasae,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q365196,2026-08-11T07:38:12Z,VERIFIED
+leader_michail_stasinopoulos,Michail Stasinopoulos,,Messini,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q373532,2026-08-11T07:38:12Z,VERIFIED
+leader_konstantinos_tsatsos,Konstantinos Tsatsos,1899-07-13,Athens,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q365209,2026-08-11T07:38:12Z,VERIFIED
+leader_konstantinos_karamanlis,Konstantinos Karamanlis,1907-03-08,Proti,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q156806,2026-08-11T07:38:12Z,VERIFIED
+leader_christos_sartzetakis,Christos Sartzetakis,1929-04-06,Neapoli,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q344729,2026-08-11T07:38:12Z,VERIFIED
+leader_konstantinos_stephanopoulos,Konstantinos Stephanopoulos,1926-08-15,Patras,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q206421,2026-08-11T07:38:12Z,VERIFIED
+leader_karolos_papoulias,Karolos Papoulias,1929-06-04,Ioannina,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q57303,2026-08-11T07:38:12Z,VERIFIED
+leader_prokopis_pavlopoulos,Prokopis Pavlopoulos,1950-07-10,Kalamata,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q3407316,2026-08-11T07:38:12Z,VERIFIED
+leader_katerina_sakellaropoulou,Katerina Sakellaropoulou,1956-05-30,Thessaloniki,Greece,Greece,Wikidata,https://www.wikidata.org/wiki/Q57415743,2026-08-11T07:38:12Z,VERIFIED
+leader_mustafa_kemal_ataturk,Mustafa Kemal Atatürk,,Thessaloniki,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q5152,2026-08-11T07:38:12Z,VERIFIED
+leader_ismet_inonu,İsmet İnönü,1884-09-24,İzmir,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q183297,2026-08-11T07:38:12Z,VERIFIED
+leader_celal_bayar,Celâl Bayar,1883-05-16,Umurbey,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q151735,2026-08-11T07:38:12Z,VERIFIED
+leader_cemal_gursel,Cemal Gürsel,1895-10-13,Hınıs,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q159161,2026-08-11T07:38:12Z,VERIFIED
+leader_cevdet_sunay,Cevdet Sunay,1899-02-10,Trabzon,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q158500,2026-08-11T07:38:12Z,VERIFIED
+leader_fahri_koruturk,Fahri Korutürk,1903-08-03,Fatih,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q313357,2026-08-11T07:38:12Z,VERIFIED
+leader_kenan_evren,Kenan Evren,1917-07-17,Kula,Turkey; Ottoman Empire,Turkey; Ottoman Empire,Wikidata,https://www.wikidata.org/wiki/Q216983,2026-08-11T07:38:12Z,VERIFIED
+leader_turgut_ozal,Turgut Özal,1927-10-13,Malatya,Turkey,Turkey,Wikidata,https://www.wikidata.org/wiki/Q180280,2026-08-11T07:38:12Z,VERIFIED
+leader_suleyman_demirel,Süleyman Demirel,1924-11-01,İslamköy,İslamköy,İslamköy,Wikidata,https://www.wikidata.org/wiki/Q151729,2026-08-11T07:38:12Z,VERIFIED
+leader_ahmet_necdet_sezer,Ahmet Necdet Sezer,1941-09-13,Afyonkarahisar,Turkey,Turkey,Wikidata,https://www.wikidata.org/wiki/Q165487,2026-08-11T07:38:12Z,VERIFIED
+leader_abdullah_gul,Abdullah Gül,1950-10-29,Kayseri,Turkey,Turkey,Wikidata,https://www.wikidata.org/wiki/Q42852,2026-08-11T07:38:12Z,VERIFIED
+leader_recep_tayyip_erdogan,Recep Tayyip Erdoğan,1954-02-26,Istanbul,Turkey,Turkey,Wikidata,https://www.wikidata.org/wiki/Q39259,2026-08-11T07:38:12Z,VERIFIED
+leader_niceto_alcala_zamora,Niceto Alcalá-Zamora,1877-07-06,Priego de Córdoba,Spain,Spain,Wikidata,https://www.wikidata.org/wiki/Q313785,2026-08-11T07:38:12Z,VERIFIED
+leader_manuel_azana,Manuel Azaña,1880-01-10,Casa natal de Manuel Azaña,Spain,Spain,Wikidata,https://www.wikidata.org/wiki/Q203708,2026-08-11T07:38:12Z,VERIFIED
+leader_francisco_franco,Francisco Franco,1892-12-04,Ferrol,Spain,Spain,Wikidata,https://www.wikidata.org/wiki/Q29179,2026-08-11T07:38:12Z,VERIFIED
+leader_mikhail_kalinin,Mikhail Kalinin,1875-11-19,Verkhnaya Troitsa,Soviet Union,Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q229828,2026-08-11T07:38:12Z,VERIFIED
+leader_nikolai_shvernik,Nikolai Shvernik,1888-05-19,Saint Petersburg,Soviet Union,Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q355639,2026-08-11T07:38:12Z,VERIFIED
+leader_kliment_voroshilov,Kliment Voroshilov,1881-02-04,Verkhnee,Soviet Union; Russian Empire,Soviet Union; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q186185,2026-08-11T07:38:12Z,VERIFIED
+leader_leonid_brezhnev,Leonid Brezhnev,1906-12-19,Kamyanske,Soviet Union,Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q765165,2026-08-11T07:38:12Z,VERIFIED
+leader_anastas_mikoyan,Anastas Mikoyan,1895-11-25,Sanahin,Soviet Union; Russian Empire,Soviet Union; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q152738,2026-08-11T07:38:12Z,VERIFIED
+leader_nikolai_podgorny,Nikolai Podgorny,1903-02-18,Karlivka,Soviet Union; Russian Empire; Ukrainian Soviet Socialist Republic; Russian Republic; Ukrainian People's Republic; Ukrainian State,Soviet Union; Russian Empire; Ukrainian Soviet Socialist Republic; Russian Republic; Ukrainian People's Republic; Ukrainian State,Wikidata,https://www.wikidata.org/wiki/Q295781,2026-08-11T07:38:12Z,VERIFIED
+leader_yuri_andropov,Yuri Andropov,1914-06-15,Soluno-Dmitriyevskoye,Soviet Union; Russian Empire; Russian Socialist Federative Soviet Republic,Soviet Union; Russian Empire; Russian Socialist Federative Soviet Republic,Wikidata,https://www.wikidata.org/wiki/Q44071,2026-08-11T07:38:12Z,VERIFIED
+leader_konstantin_chernenko,Konstantin Chernenko,1911-09-24,Bolshaya Tes,Soviet Union,Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q127442,2026-08-11T07:38:12Z,VERIFIED
+leader_mikhail_gorbachev,Mikhail Gorbachev,1931-03-02,Privolnoye,Russia; Soviet Union,Russia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q30487,2026-08-11T07:38:12Z,VERIFIED
+leader_boris_yeltsin,Boris Yeltsin,1931-02-01,Butka,Russia; Soviet Union,Russia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q34453,2026-08-11T07:38:12Z,VERIFIED
+leader_vladimir_putin,Vladimir Putin,1952-10-07,V.F. Snegiryov Maternity Hospital No.6,Russia,Russia,Wikidata,https://www.wikidata.org/wiki/Q7747,2026-08-11T07:38:12Z,VERIFIED
+leader_dmitry_medvedev,Dmitry Medvedev,1965-09-14,Saint Petersburg,Russia,Russia,Wikidata,https://www.wikidata.org/wiki/Q23530,2026-08-11T07:38:12Z,VERIFIED
+leader_stanisaw_wojciechowski,Stanisław Wojciechowski,1869-03-15,Kalisz,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q55844,2026-08-11T07:38:12Z,VERIFIED
+leader_ignacy_moscicki,Ignacy Mościcki,1867-12-01,Mierzanowo,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q310594,2026-08-11T07:38:12Z,VERIFIED
+leader_bolesaw_bierut,Bolesław Bierut,1892-04-18,Lublin,Polish People's Republic,Polish People's Republic,Wikidata,https://www.wikidata.org/wiki/Q55832,2026-08-11T07:38:12Z,VERIFIED
+leader_aleksander_zawadzki,Aleksander Zawadzki,1899-12-16,Dąbrowa Górnicza,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q712459,2026-08-11T07:38:12Z,VERIFIED
+leader_edward_ochab,Edward Ochab,1906-08-16,Kraków,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q545740,2026-08-11T07:38:12Z,VERIFIED
+leader_marian_spychalski,Marian Spychalski,1906-12-06,Łódź,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q706178,2026-08-11T07:38:12Z,VERIFIED
+leader_jozef_cyrankiewicz,Józef Cyrankiewicz,1911-04-23,Tarnów,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q434797,2026-08-11T07:38:12Z,VERIFIED
+leader_henryk_jabonski,Henryk Jabłoński,1909-12-27,Stary Waliszew,Poland; Russian Empire,Poland; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q315701,2026-08-11T07:38:12Z,VERIFIED
+leader_wojciech_jaruzelski,Wojciech Jaruzelski,1923-07-06,Kurów,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q55834,2026-08-11T07:38:12Z,VERIFIED
+leader_lech_waesa,Lech Wałęsa,1943-09-29,Popowo,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q444,2026-08-11T07:38:12Z,VERIFIED
+leader_aleksander_kwasniewski,Aleksander Kwaśniewski,1954-11-15,Białogard,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q55758,2026-08-11T07:38:12Z,VERIFIED
+leader_lech_kaczynski,Lech Kaczyński,1949-06-18,Warsaw,Poland; Polish People's Republic,Poland; Polish People's Republic,Wikidata,https://www.wikidata.org/wiki/Q2757,2026-08-11T07:38:12Z,VERIFIED
+leader_bronisaw_komorowski,Bronisław Komorowski,1952-06-04,Oborniki Śląskie,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q42939,2026-08-11T07:38:12Z,VERIFIED
+leader_andrzej_duda,Andrzej Duda,1972-05-16,Kraków,Poland,Poland,Wikidata,https://www.wikidata.org/wiki/Q9151911,2026-08-11T07:38:12Z,VERIFIED
+leader_sveinn_bjornsson,Sveinn Björnsson,1881-02-27,Copenhagen,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q207206,2026-08-11T07:38:12Z,VERIFIED
+leader_asgeir_asgeirsson,Ásgeir Ásgeirsson,1894-05-13,Governorate of Iceland,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q217848,2026-08-11T07:38:12Z,VERIFIED
+leader_kristjan_eldjarn,Kristján Eldjárn,1916-12-06,Tjörn í Svarfaðardal,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q310396,2026-08-11T07:38:12Z,VERIFIED
+leader_vigdis_finnbogadottir,Vigdís Finnbogadóttir,1930-04-15,Reykjavík,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q189797,2026-08-11T07:38:12Z,VERIFIED
+leader_olafur_ragnar_grimsson,Ólafur Ragnar Grímsson,1943-05-14,Ísafjörður,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q57284,2026-08-11T07:38:12Z,VERIFIED
+leader_guni_th_johannesson,Guðni Th. Jóhannesson,1968-06-26,Reykjavík,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q24045706,2026-08-11T07:38:12Z,VERIFIED
+leader_halla_tomasdottir,Halla Tómasdóttir,1968-10-11,Reykjavík,Iceland,Iceland,Wikidata,https://www.wikidata.org/wiki/Q24494577,2026-08-11T07:38:12Z,VERIFIED
+leader_makarios_iii,Makarios III,1913-08-13,Pano Panagia,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q153509,2026-08-11T07:38:12Z,VERIFIED
+leader_spyros_kyprianou,Spyros Kyprianou,1932-10-28,Limassol,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q552389,2026-08-11T07:38:12Z,VERIFIED
+leader_georgios_vasiliou,Georgios Vasiliou,1931-05-20,Famagusta,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q39180,2026-08-11T07:38:12Z,VERIFIED
+leader_glafkos_clerides,Glafkos Clerides,1919-04-24,Nicosia,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q317648,2026-08-11T07:38:12Z,VERIFIED
+leader_tassos_papadopoulos,Tassos Papadopoulos,1934-01-07,"Ayios Antonios, Nicosia",Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q200776,2026-08-11T07:38:12Z,VERIFIED
+leader_demetris_christofias,Demetris Christofias,1946-08-29,Kato Dikomo,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q57334,2026-08-11T07:38:12Z,VERIFIED
+leader_nicos_anastasiades,Nicos Anastasiades,1946-09-27,Pera Pedi,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q2112764,2026-08-11T07:38:12Z,VERIFIED
+leader_nikos_christodoulides,Nikos Christodoulides,1973-12-06,Geroskipou,Cyprus,Cyprus,Wikidata,https://www.wikidata.org/wiki/Q48905549,2026-08-11T07:38:12Z,VERIFIED
+leader_anthony_mamo,Anthony Mamo,1909-01-09,Birkirkara,Malta; Crown Colony of Malta; State of Malta,Malta; Crown Colony of Malta; State of Malta,Wikidata,https://www.wikidata.org/wiki/Q356756,2026-08-11T07:38:12Z,VERIFIED
+leader_anton_buttigieg,Anton Buttigieg,1912-02-19,Qala,Malta; Crown Colony of Malta; State of Malta,Malta; Crown Colony of Malta; State of Malta,Wikidata,https://www.wikidata.org/wiki/Q250177,2026-08-11T07:38:12Z,VERIFIED
+leader_agatha_barbara,Agatha Barbara,1923-03-11,Żabbar,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q168387,2026-08-11T07:38:12Z,VERIFIED
+leader_paul_xuereb,Paul Xuereb,1923-07-21,Rabat,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q167796,2026-08-11T07:38:12Z,VERIFIED
+leader_vincent_tabone,Vincent Tabone,1913-03-30,Rabat,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q167937,2026-08-11T07:38:12Z,VERIFIED
+leader_ugo_mifsud_bonnici,Ugo Mifsud Bonnici,1932-11-08,Cospicua,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q167699,2026-08-11T07:38:12Z,VERIFIED
+leader_guido_de_marco,Guido de Marco,1931-07-22,Valletta,Malta; Crown Colony of Malta; State of Malta,Malta; Crown Colony of Malta; State of Malta,Wikidata,https://www.wikidata.org/wiki/Q167724,2026-08-11T07:38:12Z,VERIFIED
+leader_eddie_fenech_adami,Eddie Fenech Adami,1934-02-07,Birkirkara,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q152511,2026-08-11T07:38:12Z,VERIFIED
+leader_george_abela,George Abela,1948-04-22,Qormi,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q57502,2026-08-11T07:38:12Z,VERIFIED
+leader_marie_louise_coleiro_preca,Marie Louise Coleiro Preca,1958-12-07,Qormi,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q6762928,2026-08-11T07:38:12Z,VERIFIED
+leader_george_vella,George Vella,1942-04-24,Żejtun,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q1508402,2026-08-11T07:38:12Z,VERIFIED
+leader_myriam_spiteri_debono,Myriam Spiteri Debono,1952-10-25,Rabat,Malta,Malta,Wikidata,https://www.wikidata.org/wiki/Q1647394,2026-08-11T07:38:12Z,VERIFIED
+leader_tomas_garrigue_masaryk,Tomáš Garrigue Masaryk,1850-03-07,Hodonín,Czechoslovakia; Cisleithania,Czechoslovakia; Cisleithania,Wikidata,https://www.wikidata.org/wiki/Q78492,2026-08-11T07:38:12Z,VERIFIED
+leader_edvard_benes,Edvard Beneš,1884-05-28,Kožlany,Austria–Hungary; Czechoslovakia,Austria–Hungary; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q152274,2026-08-11T07:38:12Z,VERIFIED
+leader_emil_hacha,Emil Hácha,1872-07-12,Trhové Sviny,Austria–Hungary; Czechoslovakia; Protectorate of Bohemia and Moravia,Austria–Hungary; Czechoslovakia; Protectorate of Bohemia and Moravia,Wikidata,https://www.wikidata.org/wiki/Q156502,2026-08-11T07:38:12Z,VERIFIED
+leader_klement_gottwald,Klement Gottwald,1896-11-23,Dědice,Czechoslovakia,Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q296054,2026-08-11T07:38:12Z,VERIFIED
+leader_antonin_zapotocky,Antonín Zápotocký,1884-12-19,Zákolany,Austria–Hungary; First Czechoslovak Republic; Czechoslovak Socialist Republic,Austria–Hungary; First Czechoslovak Republic; Czechoslovak Socialist Republic,Wikidata,https://www.wikidata.org/wiki/Q371854,2026-08-11T07:38:12Z,VERIFIED
+leader_antonin_novotny,Antonín Novotný,1904-12-10,Letňany,Austria–Hungary; Czechoslovakia,Austria–Hungary; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q156494,2026-08-11T07:38:12Z,VERIFIED
+leader_ludvik_svoboda,Ludvík Svoboda,1895-11-25,Hroznatín,Czechoslovakia,Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q310000,2026-08-11T07:38:12Z,VERIFIED
+leader_gustav_husak,Gustáv Husák,1913-01-10,Dúbravka,Czechoslovakia; Slovak Republic,Czechoslovakia; Slovak Republic,Wikidata,https://www.wikidata.org/wiki/Q157651,2026-08-11T07:38:12Z,VERIFIED
+leader_vaclav_havel,Václav Havel,1936-10-05,Prague,Czech Republic; Czechoslovakia,Czech Republic; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q36233,2026-08-11T07:38:12Z,VERIFIED
+leader_vaclav_klaus,Václav Klaus,,Prague,Czech Republic,Czech Republic,Wikidata,https://www.wikidata.org/wiki/Q57434,2026-08-11T07:38:12Z,CONFLICTING
+leader_milos_zeman,Miloš Zeman,1944-09-28,Kolín,Czech Republic; Czechoslovakia,Czech Republic; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q29032,2026-08-11T07:38:12Z,VERIFIED
+leader_petr_pavel,Petr Pavel,1961-11-01,Planá,Czech Republic,Czech Republic,Wikidata,https://www.wikidata.org/wiki/Q2080040,2026-08-11T07:38:12Z,VERIFIED
+leader_michal_kovac,Michal Kováč,1930-09-05,Ľubiša,Slovakia; Czechoslovakia,Slovakia; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q356990,2026-08-11T07:38:12Z,VERIFIED
+leader_rudolf_schuster,Rudolf Schuster,1934-01-04,Košice,Slovakia,Slovakia,Wikidata,https://www.wikidata.org/wiki/Q163813,2026-08-11T07:38:12Z,VERIFIED
+leader_ivan_gasparovic,Ivan Gašparovič,1941-03-27,Poltár,Slovakia; Czechoslovakia,Slovakia; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q57295,2026-08-11T07:38:12Z,VERIFIED
+leader_andrej_kiska,Andrej Kiska,1963-02-02,Poprad,Slovakia; Czechoslovakia,Slovakia; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q12762303,2026-08-11T07:38:12Z,VERIFIED
+leader_zuzana_caputova,Zuzana Čaputová,1973-06-21,Bratislava,Slovakia; Czechoslovakia,Slovakia; Czechoslovakia,Wikidata,https://www.wikidata.org/wiki/Q26273268,2026-08-11T07:38:12Z,VERIFIED
+leader_peter_pellegrini,Peter Pellegrini,1975-10-06,Banská Bystrica,Slovakia,Slovakia,Wikidata,https://www.wikidata.org/wiki/Q17330556,2026-08-11T07:38:12Z,VERIFIED
+leader_zoltan_tildy,Zoltán Tildy,1889-11-18,Lučenec,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q219062,2026-08-11T07:38:12Z,VERIFIED
+leader_arpad_szakasits,Árpád Szakasits,1888-12-06,Budapest,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q252414,2026-08-11T07:38:12Z,VERIFIED
+leader_sandor_ronai,Sándor Rónai,1892-10-06,Miskolc,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q880210,2026-08-11T07:38:12Z,VERIFIED
+leader_istvan_dobi,István Dobi,1898-12-31,Szőny,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q680175,2026-08-11T07:38:12Z,VERIFIED
+leader_pal_losonczi,Pál Losonczi,1919-09-18,Bolhó,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q542858,2026-08-11T07:38:12Z,VERIFIED
+leader_karoly_nemeth,Károly Németh,1922-12-14,Páka,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q256990,2026-08-11T07:38:12Z,VERIFIED
+leader_bruno_ferenc_straub,Bruno Ferenc Straub,1914-01-05,Oradea,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q527867,2026-08-11T07:38:12Z,VERIFIED
+leader_arpad_goncz,Árpád Göncz,1922-02-10,Budapest,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q102200,2026-08-11T07:38:12Z,VERIFIED
+leader_ferenc_madl,Ferenc Mádl,1931-01-29,Bánd,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q205642,2026-08-11T07:38:12Z,VERIFIED
+leader_laszlo_solyom,László Sólyom,1942-01-03,Pécs,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q152335,2026-08-11T07:38:12Z,VERIFIED
+leader_pal_schmitt,Pál Schmitt,1942-05-13,Budapest,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q184810,2026-08-11T07:38:12Z,VERIFIED
+leader_janos_ader,János Áder,1959-05-09,Csorna,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q57467,2026-08-11T07:38:12Z,VERIFIED
+leader_katalin_novak,Katalin Novák,1977-09-06,Szeged,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q21995345,2026-08-11T07:38:12Z,VERIFIED
+leader_tamas_sulyok,Tamás Sulyok,1956-03-24,Kiskunfélegyháza,Hungary,Hungary,Wikidata,https://www.wikidata.org/wiki/Q28599854,2026-08-11T07:38:12Z,VERIFIED
+leader_constantin_ion_parhon,Constantin Ion Parhon,1874-10-15,Câmpulung,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q612177,2026-08-11T07:38:12Z,VERIFIED
+leader_ion_gheorghe_maurer,Ion Gheorghe Maurer,1902-09-23,Bucharest,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q362380,2026-08-11T07:38:12Z,VERIFIED
+leader_gheorghe_gheorghiu_dej,Gheorghe Gheorghiu-Dej,1901-11-08,Bârlad,Kingdom of Romania; Romanian People's Republic,Kingdom of Romania; Romanian People's Republic,Wikidata,https://www.wikidata.org/wiki/Q294072,2026-08-11T07:38:12Z,VERIFIED
+leader_nicolae_ceausescu,Nicolae Ceaușescu,1918-01-26,Scornicești,Kingdom of Romania; Socialist Republic of Romania; Romanian People's Republic,Kingdom of Romania; Socialist Republic of Romania; Romanian People's Republic,Wikidata,https://www.wikidata.org/wiki/Q80504,2026-08-11T07:38:12Z,VERIFIED
+leader_ion_iliescu,Ion Iliescu,1930-03-03,Oltenița,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q189575,2026-08-11T07:38:12Z,VERIFIED
+leader_emil_constantinescu,Emil Constantinescu,1939-11-19,Bender,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q299152,2026-08-11T07:38:12Z,VERIFIED
+leader_traian_basescu,Traian Băsescu,1951-11-04,Murfatlar,Moldova; Romania,Moldova; Romania,Wikidata,https://www.wikidata.org/wiki/Q57279,2026-08-11T07:38:12Z,VERIFIED
+leader_klaus_iohannis,Klaus Iohannis,1959-06-13,Sibiu,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q701484,2026-08-11T07:38:12Z,VERIFIED
+leader_nicusor_dan,Nicușor Dan,1969-12-20,Făgăraș,Romania,Romania,Wikidata,https://www.wikidata.org/wiki/Q11163124,2026-08-11T07:38:12Z,VERIFIED
+leader_todor_zhivkov,Todor Zhivkov,1911-09-07,Pravets,Bulgaria; People's Republic of Bulgaria; Kingdom of Bulgaria,Bulgaria; People's Republic of Bulgaria; Kingdom of Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q28517,2026-08-11T07:38:12Z,VERIFIED
+leader_petar_mladenov,Petar Mladenov,1936-08-22,Toshevtsi,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q81144,2026-08-11T07:38:12Z,VERIFIED
+leader_zhelyu_zhelev,Zhelyu Zhelev,1935-03-03,Veselinovo,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q276567,2026-08-11T07:38:12Z,VERIFIED
+leader_petar_stoyanov,Petar Stoyanov,1952-05-25,Plovdiv; Asenovgrad,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q81215,2026-08-11T07:38:12Z,VERIFIED
+leader_georgi_parvanov,Georgi Parvanov,1957-06-28,Sirishtnik,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q57261,2026-08-11T07:38:12Z,VERIFIED
+leader_rosen_plevneliev,Rosen Plevneliev,1964-05-14,Gotse Delchev,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q295212,2026-08-11T07:38:12Z,VERIFIED
+leader_rumen_radev,Rumen Radev,1963-06-18,Dimitrovgrad,Bulgaria,Bulgaria,Wikidata,https://www.wikidata.org/wiki/Q26257557,2026-08-11T07:38:12Z,VERIFIED
+leader_haxhi_lleshi,Haxhi Lleshi,1913-10-19,Reshani,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q212666,2026-08-11T07:38:12Z,VERIFIED
+leader_ramiz_alia,Ramiz Alia,1925-10-18,Shkodër,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q156833,2026-08-11T07:38:12Z,VERIFIED
+leader_sali_berisha,Sali Berisha,1944-10-15,Viçidol,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q57625,2026-08-11T07:38:12Z,VERIFIED
+leader_rexhep_meidani,Rexhep Meidani,1944-08-17,Tirana,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q294250,2026-08-11T07:38:12Z,VERIFIED
+leader_alfred_moisiu,Alfred Moisiu,1929-12-01,Shkodër,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q190889,2026-08-11T07:38:12Z,VERIFIED
+leader_bamir_topi,Bamir Topi,1957-04-24,Tirana,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q57300,2026-08-11T07:38:12Z,VERIFIED
+leader_bujar_nishani,Bujar Nishani,1966-09-29,Durrës,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q57526,2026-08-11T07:38:12Z,VERIFIED
+leader_ilir_meta,Ilir Meta,1969-03-24,Çorovodë,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q727132,2026-08-11T07:38:12Z,VERIFIED
+leader_bajram_begaj,Bajram Begaj,1967-03-20,Rrogozhinë,Albania,Albania,Wikidata,https://www.wikidata.org/wiki/Q107422711,2026-08-11T07:38:12Z,VERIFIED
+leader_josip_broz_tito,Josip Broz Tito,1892-05-07,Kumrovec,"Hungary; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Democratic Federal Yugoslavia; Kingdom of Serbs, Croats and Slovenes","Hungary; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Democratic Federal Yugoslavia; Kingdom of Serbs, Croats and Slovenes",Wikidata,https://www.wikidata.org/wiki/Q9161,2026-08-11T07:38:12Z,VERIFIED
+leader_lazar_kolisevski,Lazar Koliševski,1914-02-12,Sveti Nikole,North Macedonia; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Kingdom of Serbia,North Macedonia; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Kingdom of Serbia,Wikidata,https://www.wikidata.org/wiki/Q470687,2026-08-11T07:38:12Z,VERIFIED
+leader_collective_rotating_presidency,collective rotating presidency,,,,,,,2026-08-11T07:38:12Z,REVIEW_RECOMMENDED
+leader_vojislav_kostunica,Vojislav Koštunica,1944-03-24,Belgrade,Serbia,Serbia,Wikidata,https://www.wikidata.org/wiki/Q33031,2026-08-11T07:38:12Z,VERIFIED
+leader_svetozar_marovic,Svetozar Marović,1955-03-31,Kotor,Montenegro,Montenegro,Wikidata,https://www.wikidata.org/wiki/Q431413,2026-08-11T07:38:12Z,VERIFIED
+leader_boris_tadic,Boris Tadić,1958-01-15,Sarajevo,Serbia,Serbia,Wikidata,https://www.wikidata.org/wiki/Q483290,2026-08-11T07:38:12Z,VERIFIED
+leader_tomislav_nikolic,Tomislav Nikolić,1952-02-15,Kragujevac,Serbia; Serbia and Montenegro; Socialist Federal Republic of Yugoslavia; Federal Republic of Yugoslavia,Serbia; Serbia and Montenegro; Socialist Federal Republic of Yugoslavia; Federal Republic of Yugoslavia,Wikidata,https://www.wikidata.org/wiki/Q57431,2026-08-11T07:38:12Z,VERIFIED
+leader_aleksandar_vucic,Aleksandar Vučić,1970-03-05,Belgrade,Serbia,Serbia,Wikidata,https://www.wikidata.org/wiki/Q222031,2026-08-11T07:38:12Z,VERIFIED
+leader_filip_vujanovic,Filip Vujanović,1954-09-01,Belgrade,Montenegro,Montenegro,Wikidata,https://www.wikidata.org/wiki/Q57542,2026-08-11T07:38:12Z,VERIFIED
+leader_milo_ukanovic,Milo Đukanović,1962-02-15,Nikšić,Montenegro,Montenegro,Wikidata,https://www.wikidata.org/wiki/Q200305,2026-08-11T07:38:12Z,VERIFIED
+leader_jakov_milatovic,Jakov Milatović,1986-12-07,Podgorica,Montenegro,Montenegro,Wikidata,https://www.wikidata.org/wiki/Q104417661,2026-08-11T07:38:12Z,VERIFIED
+leader_franjo_tuman,Franjo Tuđman,1922-05-14,Veliko Trgovišće,"Croatia; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Kingdom of Serbs, Croats and Slovenes","Croatia; Socialist Federal Republic of Yugoslavia; Kingdom of Yugoslavia; Kingdom of Serbs, Croats and Slovenes",Wikidata,https://www.wikidata.org/wiki/Q183703,2026-08-11T07:38:12Z,VERIFIED
+leader_vlatko_pavletic,Vlatko Pavletić,1930-12-02,Zagreb,Croatia,Croatia,Wikidata,https://www.wikidata.org/wiki/Q1278802,2026-08-11T07:38:12Z,VERIFIED
+leader_stjepan_mesic,Stjepan Mesić,1934-12-24,Orahovica,Croatia; Socialist Federal Republic of Yugoslavia,Croatia; Socialist Federal Republic of Yugoslavia,Wikidata,https://www.wikidata.org/wiki/Q146496,2026-08-11T07:38:12Z,VERIFIED
+leader_ivo_josipovic,Ivo Josipović,1957-08-28,Zagreb,Croatia,Croatia,Wikidata,https://www.wikidata.org/wiki/Q57258,2026-08-11T07:38:12Z,VERIFIED
+leader_kolinda_grabar_kitarovic,Kolinda Grabar-Kitarović,1968-04-29,Rijeka,Croatia,Croatia,Wikidata,https://www.wikidata.org/wiki/Q3176299,2026-08-11T07:38:12Z,VERIFIED
+leader_zoran_milanovic,Zoran Milanović,1966-10-30,Zagreb,Croatia,Croatia,Wikidata,https://www.wikidata.org/wiki/Q57687,2026-08-11T07:38:12Z,VERIFIED
+leader_milan_kucan,Milan Kučan,1941-01-14,Križevci,Slovenia,Slovenia,Wikidata,https://www.wikidata.org/wiki/Q194443,2026-08-11T07:38:12Z,VERIFIED
+leader_janez_drnovsek,Janez Drnovšek,1950-05-17,Celje,Slovenia,Slovenia,Wikidata,https://www.wikidata.org/wiki/Q171228,2026-08-11T07:38:12Z,VERIFIED
+leader_danilo_turk,Danilo Türk,1952-02-19,Maribor,Slovenia,Slovenia,Wikidata,https://www.wikidata.org/wiki/Q57329,2026-08-11T07:38:12Z,VERIFIED
+leader_borut_pahor,Borut Pahor,1963-11-02,Postojna,Slovenia,Slovenia,Wikidata,https://www.wikidata.org/wiki/Q206471,2026-08-11T07:38:12Z,VERIFIED
+leader_natasa_pirc_musar,Nataša Pirc Musar,1968-05-09,Ljubljana,Slovenia,Slovenia,Wikidata,https://www.wikidata.org/wiki/Q12797332,2026-08-11T07:38:12Z,VERIFIED
+leader_kiro_gligorov,Kiro Gligorov,1917-05-03,Štip,"North Macedonia; Socialist Federal Republic of Yugoslavia; Kingdom of Bulgaria; Kingdom of Yugoslavia; Democratic Federal Yugoslavia; Kingdom of Serbs, Croats and Slovenes","North Macedonia; Socialist Federal Republic of Yugoslavia; Kingdom of Bulgaria; Kingdom of Yugoslavia; Democratic Federal Yugoslavia; Kingdom of Serbs, Croats and Slovenes",Wikidata,https://www.wikidata.org/wiki/Q153381,2026-08-11T07:38:12Z,VERIFIED
+leader_boris_trajkovski,Boris Trajkovski,1956-06-25,Murtino,North Macedonia,North Macedonia,Wikidata,https://www.wikidata.org/wiki/Q237782,2026-08-11T07:38:12Z,VERIFIED
+leader_branko_crvenkovski,Branko Crvenkovski,1962-10-12,Sarajevo,North Macedonia,North Macedonia,Wikidata,https://www.wikidata.org/wiki/Q157111,2026-08-11T07:38:12Z,VERIFIED
+leader_gjorge_ivanov,Gjorge Ivanov,1960-05-02,Valandovo,North Macedonia,North Macedonia,Wikidata,https://www.wikidata.org/wiki/Q57436,2026-08-11T07:38:12Z,VERIFIED
+leader_stevo_pendarovski,Stevo Pendarovski,1963-04-03,Skopje,North Macedonia,North Macedonia,Wikidata,https://www.wikidata.org/wiki/Q15967423,2026-08-11T07:38:12Z,VERIFIED
+leader_gordana_siljanovska_davkova,Gordana Siljanovska-Davkova,1953-05-11,Ohrid,North Macedonia,North Macedonia,Wikidata,https://www.wikidata.org/wiki/Q12277168,2026-08-11T07:38:12Z,VERIFIED
+leader_alija_izetbegovic,Alija Izetbegović,1925-08-08,Šamac,Bosnia and Herzegovina; Socialist Federal Republic of Yugoslavia,Bosnia and Herzegovina; Socialist Federal Republic of Yugoslavia,Wikidata,https://www.wikidata.org/wiki/Q183848,2026-08-11T07:38:12Z,VERIFIED
+leader_jaan_tonisson,Jaan Tõnisson,1868-12-22,Surva,Estonia; Russian Empire,Estonia; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q710956,2026-08-11T07:38:12Z,VERIFIED
+leader_konstantin_pats,Konstantin Päts,1874-02-22,Tahkuranna,Estonia; Russian Empire,Estonia; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q299114,2026-08-11T07:38:12Z,VERIFIED
+leader_lennart_meri,Lennart Meri,1929-03-29,Tallinn,Estonia; Soviet Union,Estonia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q153149,2026-08-11T07:38:12Z,VERIFIED
+leader_arnold_ruutel,Arnold Rüütel,1928-05-10,Pahavalla,Estonia; Soviet Union,Estonia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q194000,2026-08-11T07:38:12Z,VERIFIED
+leader_toomas_hendrik_ilves,Toomas Hendrik Ilves,1953-12-26,Stockholm,Estonia,Estonia,Wikidata,https://www.wikidata.org/wiki/Q57289,2026-08-11T07:38:12Z,VERIFIED
+leader_kersti_kaljulaid,Kersti Kaljulaid,1969-12-30,Tartu,Estonia,Estonia,Wikidata,https://www.wikidata.org/wiki/Q12366816,2026-08-11T07:38:12Z,VERIFIED
+leader_alar_karis,Alar Karis,1958-03-26,Tartu,Estonia,Estonia,Wikidata,https://www.wikidata.org/wiki/Q12358575,2026-08-11T07:38:12Z,VERIFIED
+leader_alberts_kviesis,Alberts Kviesis,1881-12-22,Ērgļi,Latvia; Russian Empire,Latvia; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q382253,2026-08-11T07:38:12Z,VERIFIED
+leader_karlis_ulmanis,Kārlis Ulmanis,1877-09-04,Bērze,Latvia; Russian Empire,Latvia; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q298041,2026-08-11T07:38:12Z,VERIFIED
+leader_guntis_ulmanis,Guntis Ulmanis,1939-09-13,Riga,Latvia,Latvia,Wikidata,https://www.wikidata.org/wiki/Q60106,2026-08-11T07:38:12Z,VERIFIED
+leader_vaira_vike_freiberga,Vaira Vīķe-Freiberga,1937-12-01,Riga,Canada; Latvia,Canada; Latvia,Wikidata,https://www.wikidata.org/wiki/Q151301,2026-08-11T07:38:12Z,VERIFIED
+leader_valdis_zatlers,Valdis Zatlers,1955-03-22,Riga,Latvia,Latvia,Wikidata,https://www.wikidata.org/wiki/Q182673,2026-08-11T07:38:12Z,VERIFIED
+leader_andris_berzins,Andris Bērziņš,1944-12-10,Nītaure,Latvia; Soviet Union,Latvia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q57506,2026-08-11T07:38:12Z,VERIFIED
+leader_raimonds_vejonis,Raimonds Vējonis,1966-06-15,Q18792640,Latvia; Soviet Union,Latvia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q2416022,2026-08-11T07:38:12Z,VERIFIED
+leader_egils_levits,Egils Levits,1955-06-30,Riga,Latvia; Soviet Union; West Germany,Latvia; Soviet Union; West Germany,Wikidata,https://www.wikidata.org/wiki/Q348043,2026-08-11T07:38:12Z,VERIFIED
+leader_edgars_rinkevics,Edgars Rinkēvičs,1973-09-21,Jūrmala,Latvia; Soviet Union,Latvia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q3047551,2026-08-11T07:38:12Z,VERIFIED
+leader_antanas_smetona,Antanas Smetona,1874-08-10,Užulėnis,Lithuania; Russian Empire,Lithuania; Russian Empire,Wikidata,https://www.wikidata.org/wiki/Q296950,2026-08-11T07:38:12Z,VERIFIED
+leader_algirdas_brazauskas,Algirdas Brazauskas,1932-09-22,Rokiškis,Lithuania; Soviet Union,Lithuania; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q212751,2026-08-11T07:38:12Z,VERIFIED
+leader_valdas_adamkus,Valdas Adamkus,1926-11-03,Kaunas,United States; Lithuania,United States; Lithuania,Wikidata,https://www.wikidata.org/wiki/Q153167,2026-08-11T07:38:12Z,VERIFIED
+leader_rolandas_paksas,Rolandas Paksas,1956-06-10,Telšiai,Lithuania,Lithuania,Wikidata,https://www.wikidata.org/wiki/Q296956,2026-08-11T07:38:12Z,VERIFIED
+leader_arturas_paulauskas,Artūras Paulauskas,1953-08-23,Vilnius,Lithuania,Lithuania,Wikidata,https://www.wikidata.org/wiki/Q356704,2026-08-11T07:38:12Z,VERIFIED
+leader_dalia_grybauskaite,Dalia Grybauskaitė,,Vilnius,Lithuania,Lithuania,Wikidata,https://www.wikidata.org/wiki/Q57379,2026-08-11T07:38:12Z,VERIFIED
+leader_gitanas_nauseda,Gitanas Nausėda,1964-05-19,Klaipėda,Lithuania; Soviet Union,Lithuania; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q9268379,2026-08-11T07:38:12Z,VERIFIED
+leader_leonid_kravchuk,Leonid Kravchuk,1934-01-10,Velykyi Zhytyn,Poland; Ukraine; Soviet Union,Poland; Ukraine; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q189732,2026-08-11T07:38:12Z,VERIFIED
+leader_leonid_kuchma,Leonid Kuchma,1938-08-09,Chaikyne,Ukraine; Soviet Union,Ukraine; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q629702,2026-08-11T07:38:12Z,VERIFIED
+leader_viktor_yushchenko,Viktor Yushchenko,1954-02-23,Choruživka,Ukraine,Ukraine,Wikidata,https://www.wikidata.org/wiki/Q1459699,2026-08-11T07:38:12Z,VERIFIED
+leader_viktor_yanukovych,Viktor Yanukovych,1950-07-09,Yenakiieve,Russia; Ukraine; Soviet Union,Russia; Ukraine; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q1459658,2026-08-11T07:38:12Z,VERIFIED
+leader_oleksandr_turchynov,Oleksandr Turchynov,1964-03-31,Dnipro,Ukraine,Ukraine,Wikidata,https://www.wikidata.org/wiki/Q15850,2026-08-11T07:38:12Z,VERIFIED
+leader_petro_poroshenko,Petro Poroshenko,1965-09-26,Bolhrad,Ukraine,Ukraine,Wikidata,https://www.wikidata.org/wiki/Q58077,2026-08-11T07:38:12Z,VERIFIED
+leader_volodymyr_zelenskyy,Volodymyr Zelenskyy,1978-01-25,Kryvyi Rih,Ukraine,Ukraine,Wikidata,https://www.wikidata.org/wiki/Q3874799,2026-08-11T07:38:12Z,VERIFIED
+leader_stanislav_shushkevich,Stanislav Shushkevich,,,,,Wikidata,https://www.wikidata.org/wiki/Q113846587,2026-08-11T07:38:12Z,SINGLE_SOURCE
+leader_alexander_lukashenko,Alexander Lukashenko,1954-08-30,Kopyś,Belarus,Belarus,Wikidata,https://www.wikidata.org/wiki/Q2866,2026-08-11T07:38:12Z,VERIFIED
+leader_mircea_snegur,Mircea Snegur,1940-01-17,Trifănești,Moldova,Moldova,Wikidata,https://www.wikidata.org/wiki/Q347679,2026-08-11T07:38:12Z,VERIFIED
+leader_petru_lucinschi,Petru Lucinschi,1940-01-27,Rădulenii Vechi,Moldova; Romania,Moldova; Romania,Wikidata,https://www.wikidata.org/wiki/Q355874,2026-08-11T07:38:12Z,VERIFIED
+leader_vladimir_voronin,Vladimir Voronin,1941-05-25,Corjova,Moldova; Soviet Union,Moldova; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q189435,2026-08-11T07:38:12Z,VERIFIED
+leader_nicolae_timofti,Nicolae Timofti,1948-12-22,Ciutulești,Moldova; Romania; Soviet Union,Moldova; Romania; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q57478,2026-08-11T07:38:12Z,VERIFIED
+leader_igor_dodon,Igor Dodon,1975-02-18,Sadova,Moldova,Moldova,Wikidata,https://www.wikidata.org/wiki/Q4164146,2026-08-11T07:38:12Z,VERIFIED
+leader_maia_sandu,Maia Sandu,1972-05-24,Risipeni,Moldova; Romania; Soviet Union,Moldova; Romania; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q15071069,2026-08-11T07:38:12Z,VERIFIED
+leader_zviad_gamsakhurdia,Zviad Gamsakhurdia,1939-03-31,Tbilisi,Georgia; Soviet Union,Georgia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q218435,2026-08-11T07:38:12Z,VERIFIED
+leader_eduard_shevardnadze,Eduard Shevardnadze,1928-01-25,Mamati,Georgia; Soviet Union,Georgia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q151929,2026-08-11T07:38:12Z,VERIFIED
+leader_mikheil_saakashvili,Mikheil Saakashvili,1967-12-21,Tbilisi,,,Wikidata,https://www.wikidata.org/wiki/Q43330,2026-08-11T07:38:12Z,VERIFIED
+leader_giorgi_margvelashvili,Giorgi Margvelashvili,1969-09-04,Tbilisi,Georgia; Soviet Union,Georgia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q13107337,2026-08-11T07:38:12Z,VERIFIED
+leader_salome_zourabichvili,Salome Zourabichvili,1952-03-18,Paris,France; Georgia,France; Georgia,Wikidata,https://www.wikidata.org/wiki/Q272416,2026-08-11T07:38:12Z,VERIFIED
+leader_levon_ter_petrosyan,Levon Ter-Petrosyan,,Aleppo,Armenia,Armenia,Wikidata,https://www.wikidata.org/wiki/Q612949,2026-08-11T07:38:12Z,VERIFIED
+leader_robert_kocharyan,Robert Kocharyan,1954-08-31,Khankendi,Armenia; Soviet Union; Republic of Artsakh,Armenia; Soviet Union; Republic of Artsakh,Wikidata,https://www.wikidata.org/wiki/Q613051,2026-08-11T07:38:12Z,VERIFIED
+leader_serzh_sargsyan,Serzh Sargsyan,1954-06-30,Khankendi,Armenia; Soviet Union,Armenia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q612803,2026-08-11T07:38:12Z,VERIFIED
+leader_armen_sarkissian,Armen Sarkissian,1953-06-23,Yerevan,United Kingdom; Armenia; Saint Kitts and Nevis; Soviet Union,United Kingdom; Armenia; Saint Kitts and Nevis; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q93153,2026-08-11T07:38:12Z,VERIFIED
+leader_vahagn_khachaturyan,Vahagn Khachaturyan,1959-07-22,Sisian,Armenia; Soviet Union,Armenia; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q3553274,2026-08-11T07:38:12Z,VERIFIED
+leader_ayaz_mutalibov,Ayaz Mutalibov,1938-05-12,Baku,Azerbaijan; Soviet Union,Azerbaijan; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q355850,2026-08-11T07:38:12Z,VERIFIED
+leader_abulfaz_elchibey,Abulfaz Elchibey,,Kalaki,Azerbaijan; Soviet Union,Azerbaijan; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q319912,2026-08-11T07:38:12Z,VERIFIED
+leader_heydar_aliyev,Heydar Aliyev,1923-05-10,Nakhchivan,Azerbaijan; Soviet Union,Azerbaijan; Soviet Union,Wikidata,https://www.wikidata.org/wiki/Q157451,2026-08-11T07:38:12Z,VERIFIED
+leader_ilham_aliyev,Ilham Aliyev,,Baku,Azerbaijan,Azerbaijan,Wikidata,https://www.wikidata.org/wiki/Q57371,2026-08-11T07:38:12Z,CONFLICTING
+leader_fatmir_sejdiu,Fatmir Sejdiu,1951-10-23,Pakashtica e Epërme,Kosovo; Socialist Federal Republic of Yugoslavia; Republic of Kosova,Kosovo; Socialist Federal Republic of Yugoslavia; Republic of Kosova,Wikidata,https://www.wikidata.org/wiki/Q193148,2026-08-11T07:38:12Z,VERIFIED
+leader_atifete_jahjaga,Atifete Jahjaga,1975-04-20,Gjakova,Kosovo,Kosovo,Wikidata,https://www.wikidata.org/wiki/Q57509,2026-08-11T07:38:12Z,VERIFIED
+leader_hashim_thaci,Hashim Thaçi,1968-04-24,Skenderaj,Albania; Kosovo; Yugoslavia,Albania; Kosovo; Yugoslavia,Wikidata,https://www.wikidata.org/wiki/Q57634,2026-08-11T07:38:12Z,VERIFIED
+leader_vjosa_osmani,Vjosa Osmani,1982-05-17,Mitrovica,Kosovo,Kosovo,Wikidata,https://www.wikidata.org/wiki/Q13047644,2026-08-11T07:38:12Z,VERIFIED

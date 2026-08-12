@@ -1,0 +1,7 @@
+﻿leader_id,leader_name,country,verification_status,remaining_core_gaps,notes
+leader_manfred_gerlach,Manfred Gerlach,East Germany,REVIEW_RECOMMENDED,,No completed university degree verified in V4.
+leader_recep_tayyip_erdogan,Recep Tayyip Erdoğan,Turkey,CONFLICTING,,"Educational credential/status has been publicly disputed; institution/field retained as reported, degree intentionally left blank."
+leader_paul_xuereb,Paul Xuereb,Malta,REVIEW_RECOMMENDED,,Tertiary education not verified in V4.
+leader_karoly_nemeth,Károly Németh,Hungary (People's Republic),REVIEW_RECOMMENDED,,
+leader_collective_rotating_presidency,collective rotating presidency,Yugoslavia (SFR),CURATED_REVIEWED,birth_year,Not a person; education and gender are not applicable.
+leader_hashim_thaci,Hashim Thaçi,Kosovo,CONFLICTING,,Sources differ on the exact undergraduate field; V4 preserves both history/philosophy rather than forcing one.

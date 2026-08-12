@@ -1,0 +1,195 @@
+leader_id,leader_name,country,term_start,party_name,party_family,left_right_score,ideology_label,ideology_year,ideology_source
+leader_gaston_doumergue,Gaston Doumergue,France,1924-06-13,Radical-Socialist Party,Conservative,3.9896,Left/centre-left (source-backed numeric band),,ParlGov
+leader_albert_lebrun,Albert Lebrun,France,1932-05-10,Democratic Alliance,Centre,,Party family: Centre,,
+leader_vincent_auriol,Vincent Auriol,France,1947-01-16,SFIO,Social Democratic,,Party family: Social Democratic,,
+leader_rene_coty,René Coty,France,1954-01-16,National Centre of Independents and Peasants,Right,,Party family: Right,,
+leader_charles_de_gaulle,Charles de Gaulle,France,1959-01-08,Union for the New Republic,Right,,Party family: Right,,
+leader_alain_poher,Alain Poher,France,1969-04-28,Democratic Centre,Christian democracy,5.7216,Centre (source-backed numeric band),,ParlGov
+leader_georges_pompidou,Georges Pompidou,France,1969-06-20,Union of Democrats for the Republic,Right,,Party family: Right,,
+leader_alain_poher,Alain Poher,France,1974-04-02,Democratic Centre,Christian democracy,5.7216,Centre (source-backed numeric band),,ParlGov
+leader_francois_mitterrand,François Mitterrand,France,1981-05-21,Socialist Party,Social democracy,3.2493,Left/centre-left (source-backed numeric band),,ParlGov
+leader_jacques_chirac,Jacques Chirac,France,1995-05-17,Rally for the Republic,Conservative,7.4997,Centre-right (source-backed numeric band),,ParlGov
+leader_nicolas_sarkozy,Nicolas Sarkozy,France,2007-05-16,Union for a Popular Movement,Conservative,7.4997,Centre-right (source-backed numeric band),,ParlGov static party position
+leader_francois_hollande,François Hollande,France,2012-05-15,Socialist Party,Social democracy,3.833333253860474,Left/centre-left (source-backed numeric band),2014.0,CHES 1999-2024
+leader_emmanuel_macron,Emmanuel Macron,France,2017-05-14,La République En Marche!/Renaissance,Liberal,6.0,Centre (source-backed numeric band),,ParlGov
+leader_theodor_heuss,Theodor Heuss,West Germany,1949-09-12,FDP,Liberal,5.9233,Centre (source-backed numeric band),,ParlGov
+leader_heinrich_lubke,Heinrich Lübke,West Germany,1959-05-13,CDU,Christian democracy,6.2503,Centre-right (source-backed numeric band),,ParlGov
+leader_gustav_heinemann,Gustav Heinemann,West Germany,1969-07-01,SPD,Social democracy,3.6451,Left/centre-left (source-backed numeric band),,ParlGov
+leader_walter_scheel,Walter Scheel,West Germany,1974-07-01,FDP,Liberal,5.9233,Centre (source-backed numeric band),,ParlGov
+leader_karl_carstens,Karl Carstens,West Germany,1979-07-01,CDU,Christian democracy,6.2503,Centre-right (source-backed numeric band),,ParlGov
+leader_richard_von_weizsacker,Richard von Weizsäcker,West Germany,1984-07-01,CDU,Christian democracy,6.2503,Centre-right (source-backed numeric band),,ParlGov
+leader_richard_von_weizsacker,Richard von Weizsäcker,Germany,1990-10-03,CDU,Christian democracy,6.2503,Centre-right (source-backed numeric band),,ParlGov
+leader_roman_herzog,Roman Herzog,Germany,1994-07-01,CDU,Christian democracy,5.866666793823242,Centre (source-backed numeric band),1999.0,CHES 1999-2024
+leader_johannes_rau,Johannes Rau,Germany,1999-07-01,SPD,Social democracy,4.0,Centre (source-backed numeric band),1999.0,CHES 1999-2024
+leader_horst_kohler,Horst Köhler,Germany,2004-07-01,CDU,Christian democracy,6.36,Centre-right (source-backed numeric band),2006.0,CHES 1999-2024
+leader_christian_wulff,Christian Wulff,Germany,2010-07-01,CDU,Christian democracy,6.125,Centre-right (source-backed numeric band),2010.0,CHES 1999-2024
+leader_frank_walter_steinmeier,Frank-Walter Steinmeier,Germany,2017-03-19,SPD,Social democracy,3.61904764175415,Left/centre-left (source-backed numeric band),2019.0,CHES 1999-2024
+leader_manfred_gerlach,Manfred Gerlach,East Germany,1989-12-06,LDPD,Liberal,,Party family: Liberal,,
+leader_enrico_de_nicola,Enrico De Nicola,Italy,1946-06-28,Italian Liberal Party,Liberal,6.45,Centre-right (source-backed numeric band),,ParlGov
+leader_luigi_einaudi,Luigi Einaudi,Italy,1948-05-12,Italian Liberal Party,Liberal,6.45,Centre-right (source-backed numeric band),,ParlGov
+leader_giovanni_gronchi,Giovanni Gronchi,Italy,1955-05-11,Christian Democracy,Christian democracy,5.6611,Centre (source-backed numeric band),,ParlGov static party position
+leader_antonio_segni,Antonio Segni,Italy,1962-05-11,Christian Democracy,Christian democracy,5.6611,Centre (source-backed numeric band),,ParlGov static party position
+leader_giuseppe_saragat,Giuseppe Saragat,Italy,1964-12-29,Italian Democratic Socialist Party,Social democracy,4.6206,Centre (source-backed numeric band),,ParlGov
+leader_giovanni_leone,Giovanni Leone,Italy,1971-12-29,Christian Democracy,Christian democracy,5.6611,Centre (source-backed numeric band),,ParlGov static party position
+leader_sandro_pertini,Sandro Pertini,Italy,1978-07-09,Italian Socialist Party,Social democracy,3.7722,Left/centre-left (source-backed numeric band),,ParlGov
+leader_francesco_cossiga,Francesco Cossiga,Italy,1985-07-03,Christian Democracy,Christian democracy,5.6611,Centre (source-backed numeric band),,ParlGov static party position
+leader_oscar_luigi_scalfaro,Oscar Luigi Scalfaro,Italy,1992-05-28,Christian Democracy,Christian democracy,5.6611,Centre (source-backed numeric band),,ParlGov static party position
+leader_giorgio_napolitano,Giorgio Napolitano,Italy,2006-05-15,Democrats of the Left,Social democracy,2.71,Left/centre-left (source-backed numeric band),2006.0,CHES 1999-2024
+leader_wilhelm_miklas,Wilhelm Miklas,Austria (First Republic),1928-12-10,Christian Social Party,Christian Democratic,,Party family: Christian Democratic,,
+leader_karl_renner,Karl Renner,Austria,1945-12-20,SPÖ,Social democracy,3.7293,Left/centre-left (source-backed numeric band),,ParlGov
+leader_theodor_korner,Theodor Körner,Austria,1951-07-21,SPÖ,Social democracy,3.7293,Left/centre-left (source-backed numeric band),,ParlGov
+leader_adolf_scharf,Adolf Schärf,Austria,1957-05-22,SPÖ,Social democracy,3.7293,Left/centre-left (source-backed numeric band),,ParlGov
+leader_franz_jonas,Franz Jonas,Austria,1965-05-09,SPÖ,Social democracy,3.7293,Left/centre-left (source-backed numeric band),,ParlGov
+leader_kurt_waldheim,Kurt Waldheim,Austria,1986-07-08,ÖVP,Christian democracy,6.4733,Centre-right (source-backed numeric band),,ParlGov
+leader_thomas_klestil,Thomas Klestil,Austria,1992-07-08,ÖVP,Christian democracy,6.4733,Centre-right (source-backed numeric band),,ParlGov
+leader_heinz_fischer,Heinz Fischer,Austria,2004-07-08,SPÖ,Social democracy,3.38,Left/centre-left (source-backed numeric band),2006.0,CHES 1999-2024
+leader_lauri_relander,Lauri Relander,Finland,1925-03-02,Agrarian League,Agrarian,5.8027,Centre (source-backed numeric band),,ParlGov static party position
+leader_pehr_evind_svinhufvud,Pehr Evind Svinhufvud,Finland,1931-03-01,National Coalition Party,Conservative,7.2451,Centre-right (source-backed numeric band),,ParlGov
+leader_kyosti_kallio,Kyösti Kallio,Finland,1937-03-01,Agrarian League,Agrarian,5.8027,Centre (source-backed numeric band),,ParlGov static party position
+leader_risto_ryti,Risto Ryti,Finland,1940-12-19,National Progressive Party,Liberal,,Party family: Liberal,,
+leader_juho_kusti_paasikivi,Juho Kusti Paasikivi,Finland,1946-03-11,National Coalition Party,Conservative,7.2451,Centre-right (source-backed numeric band),,ParlGov
+leader_urho_kekkonen,Urho Kekkonen,Finland,1956-03-01,Agrarian League/Centre Party,Agrarian,,Party family: Agrarian,,
+leader_mauno_koivisto,Mauno Koivisto,Finland,1982-01-27,SDP,Social Democratic,,Party family: Social Democratic,,
+leader_martti_ahtisaari,Martti Ahtisaari,Finland,1994-03-01,SDP,Social Democratic,,Party family: Social Democratic,,
+leader_tarja_halonen,Tarja Halonen,Finland,2000-03-01,SDP,Social Democratic,,Party family: Social Democratic,,
+leader_sauli_niinisto,Sauli Niinistö,Finland,2012-03-01,National Coalition Party,Conservative,7.666666507720947,Right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_alexander_stubb,Alexander Stubb,Finland,2024-03-01,National Coalition Party,Conservative,7.818181991577148,Right (source-backed numeric band),2024.0,CHES 1999-2024
+leader_sean_t_o_kelly,Seán T. O'Kelly,Ireland,1945-06-25,Fianna Fáil,Conservative,6.0713,Centre-right (source-backed numeric band),,ParlGov
+leader_eamon_de_valera,Éamon de Valera,Ireland,1959-06-25,Fianna Fáil,Conservative,6.0713,Centre-right (source-backed numeric band),,ParlGov
+leader_erskine_hamilton_childers,Erskine Hamilton Childers,Ireland,1973-06-25,Fianna Fáil,Conservative,6.0713,Centre-right (source-backed numeric band),,ParlGov
+leader_patrick_hillery,Patrick Hillery,Ireland,1976-12-03,Fianna Fáil,Conservative,6.0713,Centre-right (source-backed numeric band),,ParlGov
+leader_mary_robinson,Mary Robinson,Ireland,1990-12-03,Labour Party,Social democracy,3.6252,Left/centre-left (source-backed numeric band),,ParlGov
+leader_bernardino_machado,Bernardino Machado,Portugal (First Republic),1925-12-11,Portuguese Republican Party,Centre Left,,Party family: Centre Left,,
+leader_francisco_craveiro_lopes,Francisco Craveiro Lopes,Portugal (Estado Novo),1951-08-09,National Union,Far Right,,Party family: Far Right,,
+leader_americo_tomas,Américo Tomás,Portugal (Estado Novo),1958-08-09,National Union/Popular National Action,Far Right,,Party family: Far Right,,
+leader_mario_soares,Mário Soares,Portugal,1986-03-09,Socialist Party,Social democracy,4.0492,Centre (source-backed numeric band),,ParlGov
+leader_jorge_sampaio,Jorge Sampaio,Portugal,1996-03-09,Socialist Party,Social democracy,3.599999904632568,Left/centre-left (source-backed numeric band),1999.0,CHES 1999-2024
+leader_anibal_cavaco_silva,Aníbal Cavaco Silva,Portugal,2006-03-09,Social Democratic Party,Liberal,6.7,Centre-right (source-backed numeric band),2006.0,CHES 1999-2024
+leader_marcelo_rebelo_de_sousa,Marcelo Rebelo de Sousa,Portugal,2016-03-09,Social Democratic Party,Liberal,6.666666507720947,Centre-right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_konstantinos_tsatsos,Konstantinos Tsatsos,Greece,1975-06-20,New Democracy,Christian democracy,6.7365,Centre-right (source-backed numeric band),,ParlGov
+leader_konstantinos_karamanlis,Konstantinos Karamanlis,Greece,1980-05-10,New Democracy,Christian democracy,6.7365,Centre-right (source-backed numeric band),,ParlGov
+leader_konstantinos_karamanlis,Konstantinos Karamanlis,Greece,1990-05-05,New Democracy,Christian democracy,6.7365,Centre-right (source-backed numeric band),,ParlGov
+leader_karolos_papoulias,Karolos Papoulias,Greece,2005-03-12,PASOK,Social democracy,4.11,Centre (source-backed numeric band),2006.0,CHES 1999-2024
+leader_prokopis_pavlopoulos,Prokopis Pavlopoulos,Greece,2015-03-13,New Democracy,Christian democracy,7.222222328186035,Centre-right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_mustafa_kemal_ataturk,Mustafa Kemal Atatürk,Turkey,1923-10-29,CHP,Social Democratic,,Party family: Social Democratic,,
+leader_ismet_inonu,İsmet İnönü,Turkey,1938-11-11,CHP,Social Democratic,,Party family: Social Democratic,,
+leader_celal_bayar,Celâl Bayar,Turkey,1950-05-22,Democrat Party,Liberal,,Party family: Liberal,,
+leader_turgut_ozal,Turgut Özal,Turkey,1989-11-09,Motherland Party,Conservative,6.213,Centre-right (source-backed numeric band),,ParlGov
+leader_suleyman_demirel,Süleyman Demirel,Turkey,1993-05-16,True Path Party,Conservative,6.8239,Centre-right (source-backed numeric band),,ParlGov static party position
+leader_abdullah_gul,Abdullah Gül,Turkey,2007-08-28,AK Party,Conservative,,Party family: Conservative,,
+leader_recep_tayyip_erdogan,Recep Tayyip Erdoğan,Turkey,2014-08-28,AK Party,Conservative,,Party family: Conservative,,
+leader_niceto_alcala_zamora,Niceto Alcalá-Zamora,Spain (Second Republic),1931-12-10,Republican Progressive Party,Centre,,Party family: Centre,,
+leader_manuel_azana,Manuel Azaña,Spain (Second Republic),1936-05-10,Republican Left,Centre Left,,Party family: Centre Left,,
+leader_dmitry_medvedev,Dmitry Medvedev,Russia,2008-05-07,United Russia,Right,,Party family: Right,,
+leader_vladimir_putin,Vladimir Putin,Russia,2012-05-07,United Russia/Independent,Right,,Party family: Right,,
+leader_ignacy_moscicki,Ignacy Mościcki,Poland (Second Republic),1926-06-04,Non-Party Bloc,Right,,Party family: Right,,
+leader_aleksander_kwasniewski,Aleksander Kwaśniewski,Poland,1995-12-23,SdRP/SLD,Social Democratic,,Party family: Social Democratic,,
+leader_lech_kaczynski,Lech Kaczyński,Poland,2005-12-23,Law and Justice,Conservative,7.76,Right (source-backed numeric band),2006.0,CHES 1999-2024
+leader_bronisaw_komorowski,Bronisław Komorowski,Poland,2010-08-06,Civic Platform,Conservative,6.0,Centre (source-backed numeric band),2010.0,CHES 1999-2024
+leader_andrzej_duda,Andrzej Duda,Poland,2015-08-06,Law and Justice,Conservative,7.941176414489746,Right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_spyros_kyprianou,Spyros Kyprianou,Cyprus,1977-08-03,Democratic Party,Conservative,5.1316,Centre (source-backed numeric band),,ParlGov
+leader_glafkos_clerides,Glafkos Clerides,Cyprus,1993-02-28,Democratic Rally,Conservative,8.6842,Right (source-backed numeric band),,ParlGov
+leader_tassos_papadopoulos,Tassos Papadopoulos,Cyprus,2003-02-28,Democratic Party,Conservative,5.1316,Centre (source-backed numeric band),,ParlGov
+leader_demetris_christofias,Demetris Christofias,Cyprus,2008-02-28,AKEL,Communist/Socialist,1.0526,Far-left/left (source-backed numeric band),,ParlGov
+leader_nicos_anastasiades,Nicos Anastasiades,Cyprus,2013-02-28,Democratic Rally,Conservative,7.5,Right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_anton_buttigieg,Anton Buttigieg,Malta,1976-12-27,Malta Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov
+leader_agatha_barbara,Agatha Barbara,Malta,1982-02-15,Malta Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov
+leader_paul_xuereb,Paul Xuereb,Malta,1987-02-15,Malta Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov
+leader_vincent_tabone,Vincent Tabone,Malta,1989-04-04,Nationalist Party,Conservative,5.7143,Centre (source-backed numeric band),,ParlGov
+leader_ugo_mifsud_bonnici,Ugo Mifsud Bonnici,Malta,1994-04-04,Nationalist Party,Conservative,5.7143,Centre (source-backed numeric band),,ParlGov
+leader_guido_de_marco,Guido de Marco,Malta,1999-04-04,Nationalist Party,Conservative,5.7143,Centre (source-backed numeric band),,ParlGov
+leader_eddie_fenech_adami,Eddie Fenech Adami,Malta,2004-04-04,Nationalist Party,Conservative,5.7143,Centre (source-backed numeric band),,ParlGov
+leader_george_abela,George Abela,Malta,2009-04-04,Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov static party position
+leader_marie_louise_coleiro_preca,Marie Louise Coleiro Preca,Malta,2014-04-04,Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov static party position
+leader_george_vella,George Vella,Malta,2019-04-04,Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov static party position
+leader_myriam_spiteri_debono,Myriam Spiteri Debono,Malta,2024-04-04,Labour Party,Social democracy,4.2105,Centre (source-backed numeric band),,ParlGov static party position
+leader_vaclav_havel,Václav Havel,Czechoslovakia,1989-12-29,Civic Forum,Liberal,,Party family: Liberal,,
+leader_vaclav_klaus,Václav Klaus,Czech Republic,2003-03-07,Civic Democratic Party,Conservative,7.08,Centre-right (source-backed numeric band),2002.0,CHES 1999-2024
+leader_milos_zeman,Miloš Zeman,Czech Republic,2013-03-08,Party of Civic Rights/Independent,Social Democratic,,Party family: Social Democratic,,
+leader_michal_kovac,Michal Kováč,Slovakia,1993-03-02,Movement for a Democratic Slovakia,Conservative,4.8914,Centre (source-backed numeric band),,ParlGov
+leader_rudolf_schuster,Rudolf Schuster,Slovakia,1999-06-15,Party of Civic Understanding,Social democracy,3.3,Left/centre-left (source-backed numeric band),,ParlGov
+leader_ivan_gasparovic,Ivan Gašparovič,Slovakia,2004-06-15,Movement for Democracy/HZDS,Nationalist,,Party family: Nationalist,,
+leader_zuzana_caputova,Zuzana Čaputová,Slovakia,2019-06-15,Progressive Slovakia,Liberal,6.0,Centre (source-backed numeric band),,ParlGov
+leader_peter_pellegrini,Peter Pellegrini,Slovakia,2024-06-15,Hlas-SD,Social Democratic,,Party family: Social Democratic,,
+leader_arpad_szakasits,Árpád Szakasits,"Hungary (Republic, 1946-1949)",1948-08-03,Hungarian Working People's Party,Communist,,Party family: Communist,,
+leader_sandor_ronai,Sándor Rónai,Hungary (People's Republic),1950-04-08,MDP,Communist,,Party family: Communist,,
+leader_arpad_goncz,Árpád Göncz,Hungary,1990-08-03,Alliance of Free Democrats,Liberal,3.9659,Left/centre-left (source-backed numeric band),,ParlGov
+leader_pal_schmitt,Pál Schmitt,Hungary,2010-08-06,Fidesz,Conservative,6.5432,Centre-right (source-backed numeric band),,ParlGov static party position
+leader_janos_ader,János Áder,Hungary,2012-05-10,Fidesz,Conservative,6.5432,Centre-right (source-backed numeric band),,ParlGov static party position
+leader_katalin_novak,Katalin Novák,Hungary,2022-05-10,Fidesz,Conservative,6.5432,Centre-right (source-backed numeric band),,ParlGov static party position
+leader_ion_iliescu,Ion Iliescu,Romania,1989-12-22,National Salvation Front/PDSR,Social Democratic,,Party family: Social Democratic,,
+leader_emil_constantinescu,Emil Constantinescu,Romania,1996-11-29,Romanian Democratic Convention,Christian democracy,6.29,Centre-right (source-backed numeric band),,ParlGov
+leader_ion_iliescu,Ion Iliescu,Romania,2000-12-20,PDSR/PSD,Social Democratic,,Party family: Social Democratic,,
+leader_traian_basescu,Traian Băsescu,Romania,2004-12-20,Democratic Party/PDL,Centre Right,,Party family: Centre Right,,
+leader_klaus_iohannis,Klaus Iohannis,Romania,2014-12-21,National Liberal Party,Liberal,6.647058963775635,Centre-right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_petar_mladenov,Petar Mladenov,Bulgaria,1990-04-03,Bulgarian Socialist Party,Social democracy,3.0064,Left/centre-left (source-backed numeric band),,ParlGov
+leader_zhelyu_zhelev,Zhelyu Zhelev,Bulgaria,1990-08-01,Union of Democratic Forces,Christian democracy,6.1111,Centre-right (source-backed numeric band),,ParlGov
+leader_petar_stoyanov,Petar Stoyanov,Bulgaria,1997-01-22,Union of Democratic Forces,Christian democracy,6.1111,Centre-right (source-backed numeric band),,ParlGov
+leader_georgi_parvanov,Georgi Parvanov,Bulgaria,2002-01-22,Bulgarian Socialist Party,Social democracy,3.0064,Left/centre-left (source-backed numeric band),,ParlGov
+leader_sali_berisha,Sali Berisha,Albania,1992-04-09,Democratic Party,Unknown,,Party family: Unknown,,
+leader_rexhep_meidani,Rexhep Meidani,Albania,1997-07-24,Socialist Party,Social Democratic,,Party family: Social Democratic,,
+leader_bamir_topi,Bamir Topi,Albania,2007-07-24,Democratic Party,Unknown,,Party family: Unknown,,
+leader_bujar_nishani,Bujar Nishani,Albania,2012-07-24,Democratic Party,Unknown,,Party family: Unknown,,
+leader_ilir_meta,Ilir Meta,Albania,2017-07-24,Socialist Movement for Integration,Social Democratic,,Party family: Social Democratic,,
+leader_lazar_kolisevski,Lazar Koliševski,Yugoslavia (SFR),1980-05-04,SKJ,Communist,,Party family: Communist,,
+leader_collective_rotating_presidency,collective rotating presidency,Yugoslavia (SFR),1980-05-15,SKJ / republican parties,Communist,,Party family: Communist,,
+leader_vojislav_kostunica,Vojislav Koštunica,Serbia and Montenegro,2000-10-07,Democratic Opposition of Serbia,Centre,,Party family: Centre,,
+leader_svetozar_marovic,Svetozar Marović,Serbia and Montenegro,2003-03-07,Democratic Party of Socialists (Montenegro),Social Democratic,,Party family: Social Democratic,,
+leader_boris_tadic,Boris Tadić,Serbia,2004-07-11,Democratic Party,Unknown,,Party family: Unknown,,
+leader_tomislav_nikolic,Tomislav Nikolić,Serbia,2012-05-31,Serbian Progressive Party,Right,,Party family: Right,,
+leader_aleksandar_vucic,Aleksandar Vučić,Serbia,2017-05-31,Serbian Progressive Party,Right,,Party family: Right,,
+leader_filip_vujanovic,Filip Vujanović,Montenegro,2006-06-03,Democratic Party of Socialists,Social Democratic,,Party family: Social Democratic,,
+leader_milo_ukanovic,Milo Đukanović,Montenegro,2018-05-20,Democratic Party of Socialists,Social Democratic,,Party family: Social Democratic,,
+leader_jakov_milatovic,Jakov Milatović,Montenegro,2023-05-20,Europe Now!,Liberal,,Party family: Liberal,,
+leader_franjo_tuman,Franjo Tuđman,Croatia,1990-05-30,Croatian Democratic Union,Christian democracy,7.1053,Centre-right (source-backed numeric band),,ParlGov
+leader_vlatko_pavletic,Vlatko Pavletić,Croatia,1999-12-10,Croatian Democratic Union,Christian democracy,7.1053,Centre-right (source-backed numeric band),,ParlGov
+leader_stjepan_mesic,Stjepan Mesić,Croatia,2000-02-18,Croatian People's Party / Independent,Liberal,,Party family: Liberal,,
+leader_ivo_josipovic,Ivo Josipović,Croatia,2010-02-18,Social Democratic Party,Social democracy,3.2456,Left/centre-left (source-backed numeric band),,ParlGov static party position
+leader_kolinda_grabar_kitarovic,Kolinda Grabar-Kitarović,Croatia,2015-02-19,Croatian Democratic Union,Christian democracy,7.333333492279053,Centre-right (source-backed numeric band),2014.0,CHES 1999-2024
+leader_zoran_milanovic,Zoran Milanović,Croatia,2020-02-18,Social Democratic Party/Independent,Social Democratic,,Party family: Social Democratic,,
+leader_milan_kucan,Milan Kučan,Slovenia,1991-05-22,Party of Democratic Renewal/Independent,Liberal,,Party family: Liberal,,
+leader_janez_drnovsek,Janez Drnovšek,Slovenia,2002-12-22,Liberal Democracy of Slovenia/Independent,Liberal,,Party family: Liberal,,
+leader_borut_pahor,Borut Pahor,Slovenia,2012-12-22,Social Democrats/Independent,Social Democratic,,Party family: Social Democratic,,
+leader_kiro_gligorov,Kiro Gligorov,North Macedonia,1991-01-31,Social Democratic Union of Macedonia,Social Democratic,,Party family: Social Democratic,,
+leader_boris_trajkovski,Boris Trajkovski,North Macedonia,1999-12-15,VMRO-DPMNE,Right,,Party family: Right,,
+leader_branko_crvenkovski,Branko Crvenkovski,North Macedonia,2004-05-12,Social Democratic Union of Macedonia,Social Democratic,,Party family: Social Democratic,,
+leader_gjorge_ivanov,Gjorge Ivanov,North Macedonia,2009-05-12,VMRO-DPMNE,Right,,Party family: Right,,
+leader_stevo_pendarovski,Stevo Pendarovski,North Macedonia,2019-05-12,Social Democratic Union of Macedonia,Social Democratic,,Party family: Social Democratic,,
+leader_gordana_siljanovska_davkova,Gordana Siljanovska-Davkova,North Macedonia,2024-05-12,VMRO-DPMNE,Right,,Party family: Right,,
+leader_alija_izetbegovic,Alija Izetbegović,Bosnia and Herzegovina,1996-10-05,Party of Democratic Action,Nationalist,,Party family: Nationalist,,
+leader_jaan_tonisson,Jaan Tõnisson,Estonia (interwar),1927-03-04,Estonian People's Party,Liberal,,Party family: Liberal,,
+leader_konstantin_pats,Konstantin Päts,Estonia (interwar),1938-04-24,Fatherland League,Nationalist,,Party family: Nationalist,,
+leader_lennart_meri,Lennart Meri,Estonia,1992-10-06,Pro Patria Union/Independent,Right,,Party family: Right,,
+leader_arnold_ruutel,Arnold Rüütel,Estonia,2001-10-08,People's Union of Estonia,Agrarian,,Party family: Agrarian,,
+leader_toomas_hendrik_ilves,Toomas Hendrik Ilves,Estonia,2006-10-09,Social Democratic Party/Independent,Social Democratic,,Party family: Social Democratic,,
+leader_alberts_kviesis,Alberts Kviesis,Latvia (interwar),1930-04-09,Latvian Farmers' Union,Agrarian,,Party family: Agrarian,,
+leader_karlis_ulmanis,Kārlis Ulmanis,Latvia (interwar),1936-04-11,Latvian Farmers' Union,Agrarian,,Party family: Agrarian,,
+leader_guntis_ulmanis,Guntis Ulmanis,Latvia,1993-07-07,Latvian Farmers' Union,Agrarian,,Party family: Agrarian,,
+leader_andris_berzins,Andris Bērziņš,Latvia,2011-07-08,Union of Greens and Farmers,Agrarian,5.2632,Centre (source-backed numeric band),,ParlGov static party position
+leader_raimonds_vejonis,Raimonds Vējonis,Latvia,2015-07-08,Latvian Green Party,Green/Ecologist,4.6711,Centre (source-backed numeric band),,ParlGov
+leader_edgars_rinkevics,Edgars Rinkēvičs,Latvia,2023-07-08,Unity/Independent,Centre Right,,Party family: Centre Right,,
+leader_antanas_smetona,Antanas Smetona,Lithuania (interwar),1926-12-19,Lithuanian Nationalist Union,Nationalist,,Party family: Nationalist,,
+leader_algirdas_brazauskas,Algirdas Brazauskas,Lithuania,1993-02-25,Democratic Labour Party,Social democracy,3.3333,Left/centre-left (source-backed numeric band),,ParlGov static party position
+leader_rolandas_paksas,Rolandas Paksas,Lithuania,2003-01-06,Liberal Democratic Party,Right,,Party family: Right,,
+leader_arturas_paulauskas,Artūras Paulauskas,Lithuania,2004-04-06,Social Democratic Party,Social Democratic,,Party family: Social Democratic,,
+leader_viktor_yushchenko,Viktor Yushchenko,Ukraine,2005-01-23,Our Ukraine,Centre Right,,Party family: Centre Right,,
+leader_viktor_yanukovych,Viktor Yanukovych,Ukraine,2010-02-25,Party of Regions,Right,,Party family: Right,,
+leader_oleksandr_turchynov,Oleksandr Turchynov,Ukraine,2014-02-23,Batkivshchyna,Centre Right,,Party family: Centre Right,,
+leader_petro_poroshenko,Petro Poroshenko,Ukraine,2014-06-07,Petro Poroshenko Bloc,Centre Right,,Party family: Centre Right,,
+leader_volodymyr_zelenskyy,Volodymyr Zelenskyy,Ukraine,2019-05-20,Servant of the People,Centre,,Party family: Centre,,
+leader_mircea_snegur,Mircea Snegur,Moldova,1991-09-03,Agrarian Democratic Party/Independent,Agrarian,,Party family: Agrarian,,
+leader_vladimir_voronin,Vladimir Voronin,Moldova,2001-04-07,Party of Communists,Communist,,Party family: Communist,,
+leader_igor_dodon,Igor Dodon,Moldova,2016-12-23,Party of Socialists,Unknown,,Party family: Unknown,,
+leader_maia_sandu,Maia Sandu,Moldova,2020-12-24,Party of Action and Solidarity,Liberal,,Party family: Liberal,,
+leader_zviad_gamsakhurdia,Zviad Gamsakhurdia,Georgia,1991-04-14,Round Table—Free Georgia,Nationalist,,Party family: Nationalist,,
+leader_eduard_shevardnadze,Eduard Shevardnadze,Georgia,1995-11-26,Citizens' Union of Georgia,Liberal,,Party family: Liberal,,
+leader_mikheil_saakashvili,Mikheil Saakashvili,Georgia,2004-01-25,United National Movement,Right,,Party family: Right,,
+leader_levon_ter_petrosyan,Levon Ter-Petrosyan,Armenia,1991-11-11,Pan-Armenian National Movement,Nationalist,,Party family: Nationalist,,
+leader_robert_kocharyan,Robert Kocharyan,Armenia,1998-04-09,Republican Party of Armenia,Right,,Party family: Right,,
+leader_serzh_sargsyan,Serzh Sargsyan,Armenia,2008-04-09,Republican Party of Armenia,Right,,Party family: Right,,
+leader_abulfaz_elchibey,Abulfaz Elchibey,Azerbaijan,1992-06-16,Azerbaijani Popular Front Party,Nationalist,,Party family: Nationalist,,
+leader_heydar_aliyev,Heydar Aliyev,Azerbaijan,1993-10-03,New Azerbaijan Party,Right,,Party family: Right,,
+leader_ilham_aliyev,Ilham Aliyev,Azerbaijan,2003-10-31,New Azerbaijan Party,Right,,Party family: Right,,
+leader_fatmir_sejdiu,Fatmir Sejdiu,Kosovo,2008-02-17,Democratic League of Kosovo,Centre Right,,Party family: Centre Right,,
+leader_hashim_thaci,Hashim Thaçi,Kosovo,2016-04-07,Democratic Party of Kosovo,Nationalist,,Party family: Nationalist,,
+leader_vjosa_osmani,Vjosa Osmani,Kosovo,2021-04-04,Vetëvendosje,Left,,Party family: Left,,
