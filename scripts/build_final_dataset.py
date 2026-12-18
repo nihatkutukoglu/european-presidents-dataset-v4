@@ -15,12 +15,12 @@ import requests
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "data/processed/european_presidential_terms_1926_2026_v4.csv"
-OUTPUT = ROOT / "data/processed/european_presidential_terms_1926_2026_v4_1.csv"
-BIO_OUT = ROOT / "data/research_v4/leader_biography_completion.csv"
-MAP_OUT = ROOT / "data/research_v4/civil_service_occupation_mapping.csv"
-AUDIT_OUT = ROOT / "data/audit_v4_1/biography_completion_review.csv"
-CACHE = ROOT / "data/research_v4/wikidata_v4_1_cache.json"
+INPUT = ROOT / "data/archive/processed/european_presidential_terms_1926_2026_v4.csv"
+OUTPUT = ROOT / "data/processed/european_presidential_terms_1926_2026.csv"
+BIO_OUT = ROOT / "data/supporting/leader_biography_completion.csv"
+MAP_OUT = ROOT / "data/supporting/civil_service_occupation_mapping.csv"
+AUDIT_OUT = ROOT / "data/supporting/biography_completion_review.csv"
+CACHE = ROOT / "data/supporting/wikidata_cache.json"
 API = "https://www.wikidata.org/w/api.php"
 HEADERS = {"User-Agent": "EuropeanPresidentsDataset/4.1 (research dataset completion)"}
 RETRIEVED_AT = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
